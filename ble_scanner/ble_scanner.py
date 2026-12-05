@@ -257,6 +257,22 @@ def launch_desktop_gui(store: DeviceStore, preferred: str, autostart: bool) -> i
     return 1
 
 
+def _show_startup_error(message: str) -> None:
+    if sys.stderr is not None:
+        print(f"Error: {message}", file=sys.stderr)
+    if platform.system() == "Windows":
+        try:
+            import tkinter as tk
+            from tkinter import messagebox
+
+            r = tk.Tk()
+            r.withdraw()
+            messagebox.showerror("BLE Scanner", message)
+            r.destroy()
+        except Exception:
+            pass
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Native Desktop BLE Scanner & Data Inspector (Linux & Windows)")
     parser.add_argument("--backend", choices=("auto", "bleak", "bluez"), default="auto", help="BLE backend")
@@ -271,11 +287,14 @@ def main() -> int:
     try:
         backend = create_backend(args.backend)
     except RuntimeError as exc:
-        print(f"Error: {exc}", file=sys.stderr)
+        _show_startup_error(str(exc))
         return 1
 
     store = DeviceStore(backend)
-    signal.signal(signal.SIGINT, signal.SIG_DFL)
+    try:
+        signal.signal(signal.SIGINT, signal.SIG_DFL)
+    except Exception:
+        pass
 
     if args.cli:
         return run_cli(store, args.duration, args.filter, args.da2026)
