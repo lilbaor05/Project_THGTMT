@@ -3,6 +3,7 @@
 #include "sensor_math.h"
 #include "rc522.h"
 #include "sl_i2cspm_instances.h"
+#include "sl_power_manager.h"
 #include <string.h>
 
 static int16_t sht_t;
@@ -35,7 +36,8 @@ static void sht_start(uint32_t now, bool humidity) {
   sht_deadline = now + 120u;
   I2C_TransferReturn_TypeDef r = I2C_TransferInit(sl_i2cspm_inst, &transaction);
   sht_inflight = (r == i2cTransferInProgress || r == i2cTransferDone);
-  if (!sht_inflight) { sht_status = DA_SENSOR_BUS_ERROR; sht_stage = 0; }
+  if (sht_inflight) { sl_power_manager_add_em_requirement(SL_POWER_MANAGER_EM1); }
+  else { sht_status = DA_SENSOR_BUS_ERROR; sht_stage = 0; }
 }
 #endif
 
@@ -69,6 +71,7 @@ void sensors_process(uint32_t now) {
     if (r == i2cTransferDone) {
       bool ok = da_sht_decode(readback, sht_stage == 2, &sht_t, &sht_h);
       sht_inflight = false;
+      sl_power_manager_remove_em_requirement(SL_POWER_MANAGER_EM1);
       if (!ok) { sht_status = DA_SENSOR_CHECKSUM; sht_stage = 0; }
       else if (sht_stage == 1) { sht_stage = 2; sht_start(now, true); }
       else { sht_status = DA_SENSOR_OK; sht_stage = 0; }
@@ -78,6 +81,7 @@ void sensors_process(uint32_t now) {
       I2C_Enable(sl_i2cspm_inst, true);
       sht_stage = 0;
       sht_inflight = false;
+      sl_power_manager_remove_em_requirement(SL_POWER_MANAGER_EM1);
     }
   }
 #endif

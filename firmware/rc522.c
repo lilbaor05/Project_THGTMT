@@ -48,11 +48,14 @@
 
 static bool rc522_ready = false;
 
-static inline void cs_low(void)  { GPIO_PinOutClear(DA_RC522_CS_PORT, DA_RC522_CS_PIN); }
+static inline void cs_low(void) {
+  while (USART2->STATUS & USART_STATUS_RXDATAV) (void)USART2->RXDATA;
+  GPIO_PinOutClear(DA_RC522_CS_PORT, DA_RC522_CS_PIN);
+}
 static inline void cs_high(void) { GPIO_PinOutSet(DA_RC522_CS_PORT, DA_RC522_CS_PIN); }
 
 static uint8_t spi_xfer(uint8_t tx) {
-  return USART_SpiTransfer(USART1, tx);
+  return USART_SpiTransfer(USART2, tx);
 }
 
 static void write_reg(uint8_t reg, uint8_t val) {
@@ -165,7 +168,7 @@ static uint8_t select_cascade(uint8_t cmd_sel, uint8_t uid4[4], uint8_t *sak) {
 uint8_t rc522_init(void) {
   USART_InitSync_TypeDef init = USART_INITSYNC_DEFAULT;
   sl_clock_manager_enable_bus_clock(SL_BUS_CLOCK_GPIO);
-  sl_clock_manager_enable_bus_clock(SL_BUS_CLOCK_USART1);
+  sl_clock_manager_enable_bus_clock(SL_BUS_CLOCK_USART2);
 
   GPIO_PinModeSet(DA_RC522_MOSI_PORT, DA_RC522_MOSI_PIN, gpioModePushPull, 0);
   GPIO_PinModeSet(DA_RC522_MISO_PORT, DA_RC522_MISO_PIN, gpioModeInput, 0);
@@ -173,15 +176,15 @@ uint8_t rc522_init(void) {
   GPIO_PinModeSet(DA_RC522_CS_PORT,   DA_RC522_CS_PIN,   gpioModePushPull, 1);
   GPIO_PinModeSet(DA_RC522_RST_PORT,  DA_RC522_RST_PIN,  gpioModePushPull, 0);
 
-  init.baudrate  = 2000000u;
+  init.baudrate  = 1100000u;
   init.clockMode = usartClockMode0;
   init.msbf      = true;
-  USART_InitSync(USART1, &init);
+  USART_InitSync(USART2, &init);
 
-  GPIO->USARTROUTE[1].TXROUTE  = (DA_RC522_MOSI_PORT << _GPIO_USART_TXROUTE_PORT_SHIFT) | (DA_RC522_MOSI_PIN << _GPIO_USART_TXROUTE_PIN_SHIFT);
-  GPIO->USARTROUTE[1].RXROUTE  = (DA_RC522_MISO_PORT << _GPIO_USART_RXROUTE_PORT_SHIFT) | (DA_RC522_MISO_PIN << _GPIO_USART_RXROUTE_PIN_SHIFT);
-  GPIO->USARTROUTE[1].CLKROUTE = (DA_RC522_SCK_PORT  << _GPIO_USART_CLKROUTE_PORT_SHIFT) | (DA_RC522_SCK_PIN  << _GPIO_USART_CLKROUTE_PIN_SHIFT);
-  GPIO->USARTROUTE[1].ROUTEEN  = GPIO_USART_ROUTEEN_TXPEN | GPIO_USART_ROUTEEN_RXPEN | GPIO_USART_ROUTEEN_CLKPEN;
+  GPIO->USARTROUTE[2].TXROUTE  = (DA_RC522_MOSI_PORT << _GPIO_USART_TXROUTE_PORT_SHIFT) | (DA_RC522_MOSI_PIN << _GPIO_USART_TXROUTE_PIN_SHIFT);
+  GPIO->USARTROUTE[2].RXROUTE  = (DA_RC522_MISO_PORT << _GPIO_USART_RXROUTE_PORT_SHIFT) | (DA_RC522_MISO_PIN << _GPIO_USART_RXROUTE_PIN_SHIFT);
+  GPIO->USARTROUTE[2].CLKROUTE = (DA_RC522_SCK_PORT  << _GPIO_USART_CLKROUTE_PORT_SHIFT) | (DA_RC522_SCK_PIN  << _GPIO_USART_CLKROUTE_PIN_SHIFT);
+  GPIO->USARTROUTE[2].ROUTEEN  = GPIO_USART_ROUTEEN_TXPEN | GPIO_USART_ROUTEEN_RXPEN | GPIO_USART_ROUTEEN_CLKPEN;
 
   sl_udelay_wait(1000u);
   GPIO_PinOutSet(DA_RC522_RST_PORT, DA_RC522_RST_PIN);

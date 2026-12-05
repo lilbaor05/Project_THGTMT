@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iarProjectConnection name="Simplicity Configurator" version="1.8">
+  <files>
+    <group name="config">
+      <path>config\sl_memory_manager_region_config.h</path>
+    </group>
+    <group name="autogen">
+      <group name=".slc_state">
+        <path>autogen\.slc_state\.crc_config.crc</path>
+      </group>
+      <path>autogen\RTE_Components.h</path>
+      <path>autogen\sl_component_catalog.h</path>
+      <path>autogen\linkerfile.icf</path>
+      <path>autogen\gen.properties</path>
+    </group>
+    <group name="simplicity_sdk_2025.6.3">
+      <group name="platform">
+        <group name="Device">
+          <group name="SiliconLabs">
+            <group name="EFR32MG21">
+              <group name="Source">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Source\system_efr32mg21.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Source\startup_efr32mg21.c</path>
+              </group>
+              <group name="Include">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21a020f1024im32.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_acmp.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_aes.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_bufc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_buram.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_burtc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_cmu.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_devinfo.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_dma_descriptor.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_dpll.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_emu.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_fsrco.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_gpcrc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_gpio.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_gpio_port.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_hfrco.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_hfxo.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_i2c.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_iadc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_icache.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_ldma.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_ldmaxbar.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_ldmaxbar_defines.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_letimer.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_lfrco.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_lfxo.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_lvgd.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_msc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_prs.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_prs_signals.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_rtcc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_semailbox.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_smu.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_syscfg.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_timer.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_ulfrco.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_usart.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_wdog.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\em_device.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\Device\SiliconLabs\EFR32MG21\Include\system_efr32mg21.h</path>
+              </group>
+            </group>
+          </group>
+        </group>
+        <group name="CMSIS">
+          <group name="Core">
+            <group name="Include">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\CMSIS\Core\Include\cmsis_compiler.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\CMSIS\Core\Include\cmsis_version.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\CMSIS\Core\Include\tz_context.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\CMSIS\Core\Include\cmsis_iccarm.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\CMSIS\Core\Include\core_cm33.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\CMSIS\Core\Include\mpu_armv8.h</path>
+            </group>
+          </group>
+        </group>
+        <group name="common">
+          <group name="inc">
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\common\inc\sl_code_classification.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\common\inc\sli_code_classification.h</path>
+          </group>
+        </group>
+        <group name="service">
+          <group name="memory_manager">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\service\memory_manager\src\sl_memory_manager_region.c</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk\platform\service\memory_manager\inc\sl_memory_manager_region.h</path>
+            </group>
+          </group>
+        </group>
+      </group>
+    </group>
+  </files>
+  <SimplicityStudioMetadata>
+    <metadata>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</metadata>
+  </SimplicityStudioMetadata>
+</iarProjectConnection>

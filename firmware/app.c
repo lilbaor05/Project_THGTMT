@@ -24,6 +24,21 @@ static int32_t filtered[2];
 static uint8_t last_set[DA_CONFIG_SIZE];
 static uint16_t last_set_seq;
 static bool have_set;
+static uint8_t last_uid[DA_RFID_MAX_UID];
+static uint8_t last_uid_len;
+static uint8_t last_sak;
+
+static uint8_t dec_to_bcd(uint8_t val) {
+  if (val > 99u) val = 99u;
+  return (uint8_t)(((val / 10u) << 4) | (val % 10u));
+}
+
+static void encode_x100_bcd(int32_t x100, uint8_t out[2]) {
+  if (x100 < 0) x100 = 0;
+  if (x100 > 9999) x100 = 9999;
+  out[0] = dec_to_bcd((uint8_t)(x100 / 100));
+  out[1] = dec_to_bcd((uint8_t)(x100 % 100));
+}
 
 static uint32_t now_ms(void) {
   uint64_t ms = 0;
@@ -51,22 +66,28 @@ static sl_status_t set_adv_interval(uint32_t ms) {
 }
 
 static void update_adv(void) {
-  /* 31-byte primary AD: flags(3), 128-bit service data(28).
-   * Custom UUID 9716d472-766d-4dae-95e1-b6ac1d272026, little-endian on wire.
-   * Service payload (10B): ver/filter(1), status(sht|rfid<<4)(1), T(2), RH(2),
-   * rfid_uid_len(1), rfid_uid[0..2] or [0..3]:
-   * Total 21 header + 10 = 31 bytes (packs HTU T, RH, statuses, uid_len, UID[0..2]). */
-  uint8_t p[31] = {2, 1, 6, 27, 0x21, 0x26, 0x20, 0x27, 0x1d, 0xac, 0xb6, 0xe1, 0x95,
-                   0xae, 0x4d, 0x6d, 0x76, 0x72, 0xd4, 0x16, 0x97};
-  p[21] = (uint8_t)(DA_VERSION | (cfg.filter << 4));
-  p[22] = (uint8_t)((sample.sht_status & 0x0Fu) | ((sample.rfid_status & 0x0Fu) << 4));
-  da_put_u16(p + 23, (uint16_t)sample.sht_temp);
-  da_put_u16(p + 25, sample.sht_rh);
-  p[27] = sample.rfid_uid_len;
-  p[28] = sample.rfid_uid[0];
-  p[29] = sample.rfid_uid[1];
-  p[30] = sample.rfid_uid[2];
-  adv_ok = sl_bt_legacy_advertiser_set_data(adv_handle, 0, sizeof(p), p) == SL_STATUS_OK;
+  /* Scan Response: Manufacturer Specific Data (0xFF), Company ID 0x02FF (Silicon Labs).
+   * Payload: Temp BCD (2B: int, frac), RH BCD (2B: int, frac), latched RFID UID HEX (4B or 7B). */
+  uint8_t sr[15];
+  uint8_t uid_bytes = (last_uid_len >= 7u) ? 7u : 4u;
+  uint8_t t_bcd[2], rh_bcd[2];
+  encode_x100_bcd(sample.sht_status == DA_SENSOR_OK ? sample.sht_temp : 0, t_bcd);
+  encode_x100_bcd(sample.sht_status == DA_SENSOR_OK ? sample.sht_rh : 0, rh_bcd);
+
+  sr[0] = (uint8_t)(1u + 2u + 2u + 2u + uid_bytes);
+  sr[1] = 0xFFu;
+  sr[2] = 0xFFu;
+  sr[3] = 0x02u;
+  sr[4] = t_bcd[0];
+  sr[5] = t_bcd[1];
+  sr[6] = rh_bcd[0];
+  sr[7] = rh_bcd[1];
+  if (last_uid_len >= 4u) {
+    memcpy(sr + 8, last_uid, uid_bytes);
+  } else {
+    memset(sr + 8, 0, uid_bytes);
+  }
+  adv_ok = sl_bt_legacy_advertiser_set_data(adv_handle, 1, (size_t)(sr[0] + 1u), sr) == SL_STATUS_OK;
 }
 
 static void line(unsigned n, const char *s) {
@@ -85,18 +106,18 @@ static void draw_lcd(void) {
   snprintf(b, sizeof(b), "HTU status: %u", sample.sht_status);
   line(3, b);
 
-  if (sample.rfid_status == DA_SENSOR_OK && sample.rfid_uid_len >= 4) {
-    line(4, "RFID: CARD OK");
-    if (sample.rfid_uid_len >= 7) {
+  if (last_uid_len >= 4u) {
+    line(4, sample.rfid_status == DA_SENSOR_OK ? "RFID: CARD OK" : "RFID: HOLD UID");
+    if (last_uid_len >= 7u) {
       snprintf(b, sizeof(b), "UID:%02X%02X%02X%02X%02X%02X%02X",
-               sample.rfid_uid[0], sample.rfid_uid[1], sample.rfid_uid[2], sample.rfid_uid[3],
-               sample.rfid_uid[4], sample.rfid_uid[5], sample.rfid_uid[6]);
+               last_uid[0], last_uid[1], last_uid[2], last_uid[3],
+               last_uid[4], last_uid[5], last_uid[6]);
     } else {
       snprintf(b, sizeof(b), "UID: %02X %02X %02X %02X",
-               sample.rfid_uid[0], sample.rfid_uid[1], sample.rfid_uid[2], sample.rfid_uid[3]);
+               last_uid[0], last_uid[1], last_uid[2], last_uid[3]);
     }
     line(5, b);
-    snprintf(b, sizeof(b), "SAK:0x%02X Len:%u", sample.rfid_sak, sample.rfid_uid_len);
+    snprintf(b, sizeof(b), "SAK:0x%02X Len:%u", last_sak, last_uid_len);
     line(6, b);
   } else {
     snprintf(b, sizeof(b), "RFID status: %u", sample.rfid_status);
@@ -187,6 +208,11 @@ void app_process_action(void) {
   if (measuring && !sensors_busy()) {
     measuring = false;
     sensors_result(&sample);
+    if (sample.rfid_status == DA_SENSOR_OK && sample.rfid_uid_len >= 4u) {
+      memcpy(last_uid, sample.rfid_uid, DA_RFID_MAX_UID);
+      last_uid_len = sample.rfid_uid_len;
+      last_sak = sample.rfid_sak;
+    }
     sample.sequence++;
     sample.uptime_ms = now;
     apply_filter();
@@ -208,12 +234,15 @@ void sl_bt_on_event(sl_bt_msg_t *evt) {
     if (session_ok) sample.session = da_get_u32(random);
     if (sl_bt_advertiser_create_set(&adv_handle) != SL_STATUS_OK) return;
     if (set_adv_interval(cfg.adv_ms) != SL_STATUS_OK) return;
+    {
+      const uint8_t adv_primary[] = {
+        2, 1, 6,
+        18, 9, 'A', 'i', 'm', '_', 'R', 'a', 'd', 'i', 'a', 'n', 't', '_', 'H', 'C', 'M', 'U', 'S'
+      };
+      if (sl_bt_legacy_advertiser_set_data(adv_handle, 0, sizeof(adv_primary), adv_primary) != SL_STATUS_OK) return;
+    }
     update_adv();
     if (!adv_ok) return;
-    {
-      const uint8_t name[] = {7, 9, 'D', 'A', '2', '0', '2', '6'};
-      if (sl_bt_legacy_advertiser_set_data(adv_handle, 1, sizeof(name), name) != SL_STATUS_OK) return;
-    }
     ready = sl_bt_legacy_advertiser_start(adv_handle, sl_bt_legacy_advertiser_scannable) == SL_STATUS_OK;
     next_sample = now_ms() + cfg.sample_ms;
   }

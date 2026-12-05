@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iarProjectConnection name="Simplicity Configurator" version="1.8">
+  <files>
+    <group name="config">
+      <path>config\sl_memory_config.h</path>
+      <path>config\sl_bluetooth_config.h</path>
+      <path>config\sl_clock_manager_oscillator_config.h</path>
+      <path>config\sl_clock_manager_tree_config.h</path>
+      <path>config\sl_iostream_usart_vcom_config.h</path>
+      <path>config\sl_i2cspm_inst_config.h</path>
+      <path>config\glib_config.h</path>
+      <path>config\sl_memlcd_usart_config.h</path>
+      <path>config\sl_sleeptimer_config.h</path>
+      <path>config\sl_power_manager_config.h</path>
+      <path>config\nvm3_default_config.h</path>
+      <path>config\psa_crypto_config.h</path>
+      <path>config\sl_memory_manager_config.h</path>
+      <path>config\dmadrv_config.h</path>
+      <path>config\sl_interrupt_manager_s2_config.h</path>
+      <path>config\sl_board_control_config.h</path>
+      <path>config\sl_memory_manager_region_config.h</path>
+      <path>config\sl_bluetooth_advertiser_config.h</path>
+      <path>config\sl_debug_swo_config.h</path>
+      <path>config\sl_bt_host_adaptation_config.h</path>
+      <path>config\sl_rail_util_power_manager_init_config.h</path>
+      <path>config\sl_rail_util_pa_config.h</path>
+      <path>config\sl_rail_util_rf_path_config.h</path>
+      <path>config\sl_core_config.h</path>
+      <path>config\emlib_core_debug_config.h</path>
+      <path>config\sl_mbedtls_config.h</path>
+      <path>config\sl_mbedtls_device_config.h</path>
+    </group>
+    <group name="autogen">
+      <group name=".slc_state">
+        <path>autogen\.slc_state\.crc_config.crc</path>
+      </group>
+      <path>autogen\sl_bluetooth.c</path>
+      <path>autogen\sl_bluetooth.h</path>
+      <path>autogen\sl_board_default_init.c</path>
+      <path>autogen\RTE_Components.h</path>
+      <path>autogen\sl_component_catalog.h</path>
+      <path>autogen\sl_event_handler.h</path>
+      <path>autogen\sl_event_handler.c</path>
+      <path>autogen\sl_i2cspm_init.c</path>
+      <path>autogen\sl_i2cspm_instances.h</path>
+      <path>autogen\sl_iostream_handles.h</path>
+      <path>autogen\sl_iostream_handles.c</path>
+      <path>autogen\sl_iostream_init_instances.h</path>
+      <path>autogen\sl_iostream_init_usart_instances.c</path>
+      <path>autogen\sl_iostream_init_usart_instances.h</path>
+      <path>autogen\sli_mbedtls_config_autogen.h</path>
+      <path>autogen\sli_mbedtls_config_transform_autogen.h</path>
+      <path>autogen\sl_power_manager_handler.c</path>
+      <path>autogen\sli_psa_config_autogen.h</path>
+      <path>autogen\sli_psa_builtin_config_autogen.h</path>
+      <path>autogen\linkerfile.icf</path>
+      <path>autogen\gen.properties</path>
+    </group>
+    <group name="simplicity_sdk_2024.6.0">
+      <group name="platform">
+        <group name="Device">
+          <group name="SiliconLabs">
+            <group name="EFR32MG21">
+              <group name="Source">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Source\system_efr32mg21.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Source\startup_efr32mg21.c</path>
+              </group>
+              <group name="Include">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21a020f1024im32.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_acmp.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_aes.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_bufc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_buram.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_burtc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_cmu.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_devinfo.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_dma_descriptor.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_dpll.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_emu.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_fsrco.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_gpcrc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_gpio.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_gpio_port.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_hfrco.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_hfxo.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_i2c.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_iadc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_icache.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_ldma.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_ldmaxbar.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_ldmaxbar_defines.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_letimer.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_lfrco.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_lfxo.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_lvgd.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_msc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_prs.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_prs_signals.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_rtcc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_semailbox.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_smu.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_syscfg.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_timer.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_ulfrco.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_usart.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\efr32mg21_wdog.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\em_device.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\Device\SiliconLabs\EFR32MG21\Include\system_efr32mg21.h</path>
+              </group>
+            </group>
+          </group>
+        </group>
+        <group name="common">
+          <group name="inc">
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\inc\sl_atomic.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\inc\sl_bit.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\inc\sl_code_classification.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\inc\sli_code_classification.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\inc\sl_enum.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\inc\sl_assert.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\inc\sl_common.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\inc\sl_core.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\inc\sl_string.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\inc\sl_slist.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\inc\sl_status.h</path>
+          </group>
+          <group name="src">
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\src\sl_assert.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\src\sl_core_cortexm.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\src\sl_string.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\src\sl_slist.c</path>
+          </group>
+          <group name="toolchain">
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\toolchain\inc\sl_memory_region.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\common\toolchain\inc\sl_memory.h</path>
+            </group>
+          </group>
+        </group>
+        <group name="service">
+          <group name="clock_manager">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\clock_manager\src\sl_clock_manager_init.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\clock_manager\src\sli_clock_manager_init_hal.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\clock_manager\src\sl_clock_manager_init_hal_s2.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\clock_manager\src\sl_clock_manager.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\clock_manager\src\sli_clock_manager_hal.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\clock_manager\src\sl_clock_manager_hal_s2.c</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\clock_manager\inc\sl_clock_manager_init.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\clock_manager\inc\sl_clock_manager.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\clock_manager\inc\sli_clock_manager.h</path>
+            </group>
+          </group>
+          <group name="device_manager">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\device_manager\src\sl_device_clock.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\device_manager\src\sl_device_peripheral.c</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\device_manager\inc\sl_device_clock.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\device_manager\inc\sl_device_peripheral.h</path>
+            </group>
+            <group name="devices">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\device_manager\devices\sl_device_peripheral_hal_efr32xg21.c</path>
+            </group>
+          </group>
+          <group name="interrupt_manager">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\interrupt_manager\src\sli_interrupt_manager.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\interrupt_manager\src\sl_interrupt_manager_cortexm.c</path>
+            </group>
+            <group name="inc">
+              <group name="arm">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\interrupt_manager\inc\arm\cmsis_nvic_virtual.h</path>
+              </group>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\interrupt_manager\inc\sl_interrupt_manager.h</path>
+            </group>
+          </group>
+          <group name="iostream">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\iostream\src\sl_iostream.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\iostream\src\sl_iostream_uart.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\iostream\src\sl_iostream_usart.c</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\iostream\inc\sl_iostream.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\iostream\inc\sl_iostream_uart.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\iostream\inc\sli_iostream_uart.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\iostream\inc\sl_iostream_usart.h</path>
+            </group>
+          </group>
+          <group name="memory_manager">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\memory_manager\src\sl_memory_manager.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\memory_manager\src\sl_memory_manager_dynamic_reservation.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\memory_manager\src\sli_memory_manager_common.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\memory_manager\src\sl_memory_manager_retarget.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\memory_manager\src\sli_memory_manager.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\memory_manager\src\sl_memory_manager_pool.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\memory_manager\src\sl_memory_manager_region.c</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\memory_manager\inc\sl_memory_manager.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\memory_manager\inc\sl_memory_manager_region.h</path>
+            </group>
+            <group name="profiler">
+              <group name="src">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\memory_manager\profiler\src\sli_memory_profiler_stubs.c</path>
+              </group>
+              <group name="inc">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\memory_manager\profiler\inc\sli_memory_profiler.h</path>
+              </group>
+            </group>
+          </group>
+          <group name="power_manager">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\power_manager\src\sl_power_manager.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\power_manager\src\sl_power_manager_debug.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\power_manager\src\sl_power_manager_hal_s2.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\power_manager\src\sli_power_manager_private.h</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\power_manager\inc\sl_power_manager.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\power_manager\inc\sl_power_manager_debug.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\power_manager\inc\sli_power_manager.h</path>
+            </group>
+          </group>
+          <group name="system">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\system\src\sl_system_init.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\system\src\sl_system_process_action.c</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\system\inc\sl_system_init.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\system\inc\sl_system_process_action.h</path>
+            </group>
+          </group>
+          <group name="sleeptimer">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\sleeptimer\src\sl_sleeptimer.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\sleeptimer\src\sl_sleeptimer_hal_rtcc.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\sleeptimer\src\sl_sleeptimer_hal_prortc.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\sleeptimer\src\sl_sleeptimer_hal_burtc.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\sleeptimer\src\sl_sleeptimer_hal_timer.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\sleeptimer\src\sli_sleeptimer_hal.h</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\sleeptimer\inc\sl_sleeptimer.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\sleeptimer\inc\sli_sleeptimer.h</path>
+            </group>
+          </group>
+          <group name="udelay">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\udelay\src\sl_udelay.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\udelay\src\sl_udelay_armv6m_iar.s</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\service\udelay\inc\sl_udelay.h</path>
+            </group>
+          </group>
+        </group>
+        <group name="CMSIS">
+          <group name="Core">
+            <group name="Include">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\CMSIS\Core\Include\cmsis_compiler.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\CMSIS\Core\Include\cmsis_version.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\CMSIS\Core\Include\tz_context.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\CMSIS\Core\Include\cmsis_iccarm.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\CMSIS\Core\Include\core_cm33.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\CMSIS\Core\Include\mpu_armv8.h</path>
+            </group>
+          </group>
+        </group>
+        <group name="driver">
+          <group name="debug">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\driver\debug\src\sl_debug_swo.c</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\driver\debug\inc\sl_debug_swo.h</path>
+            </group>
+          </group>
+          <group name="i2cspm">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\driver\i2cspm\src\sl_i2cspm.c</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\driver\i2cspm\inc\sl_i2cspm.h</path>
+            </group>
+          </group>
+        </group>
+        <group name="emdrv">
+          <group name="dmadrv">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\dmadrv\src\dmadrv.c</path>
+            </group>
+            <group name="inc">
+              <group name="s2_signals">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\dmadrv\inc\s2_signals\dmadrv_signals.h</path>
+              </group>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\dmadrv\inc\dmadrv.h</path>
+            </group>
+          </group>
+          <group name="common">
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\common\inc\ecode.h</path>
+            </group>
+          </group>
+          <group name="nvm3">
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\nvm3\inc\nvm3_default.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\nvm3\inc\nvm3.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\nvm3\inc\nvm3_generic.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\nvm3\inc\nvm3_hal.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\nvm3\inc\nvm3_hal_flash.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\nvm3\inc\nvm3_lock.h</path>
+            </group>
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\nvm3\src\nvm3_default_common_linker.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\nvm3\src\nvm3_hal_flash.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\nvm3\src\nvm3_lock.c</path>
+            </group>
+            <group name="lib">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emdrv\nvm3\lib\libnvm3_CM33_iar.a</path>
+            </group>
+          </group>
+        </group>
+        <group name="middleware">
+          <group name="glib">
+            <group name="dmd">
+              <group name="display">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\dmd\display\dmd_memlcd.c</path>
+              </group>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\dmd\dmd.h</path>
+            </group>
+            <group name="glib">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\glib\bmp.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\glib\glib.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\glib\glib_bitmap.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\glib\glib_circle.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\glib\glib_line.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\glib\glib_polygon.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\glib\glib_rectangle.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\glib\glib_string.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\glib\bmp.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\glib\glib.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\glib\glib_color.h</path>
+            </group>
+            <group name="fonts">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\fonts\glib_font_narrow_6x8.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\fonts\glib_font_normal_8x8.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\fonts\glib_font_number_16x20.c</path>
+            </group>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\em_types.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\bmp_conf.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\middleware\glib\bpmfont.h</path>
+          </group>
+        </group>
+        <group name="emlib">
+          <group name="src">
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_acmp.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_burtc.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_cmu.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_core.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_dbg.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_emu.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_gpcrc.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_gpio.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_i2c.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_iadc.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_ldma.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_letimer.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_msc.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_prs.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_rmu.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_rtcc.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_se.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_system.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_timer.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_usart.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\src\em_wdog.c</path>
+          </group>
+          <group name="inc">
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_acmp.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_burtc.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_chip.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_cmu.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_cmu_compat.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\sli_em_cmu.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_assert.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_bus.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_common.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_ramfunc.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_version.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_core.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_core_generic.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_dbg.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_emu.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_gpcrc.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_gpio.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_i2c.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_iadc.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_ldma.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_letimer.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_msc.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_msc_compat.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_prs.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_rmu.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_rtcc.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_se.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_smu.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_syscfg.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_system.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_system_generic.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_timer.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_usart.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\emlib\inc\em_wdog.h</path>
+          </group>
+        </group>
+        <group name="security">
+          <group name="sl_component">
+            <group name="sl_mbedtls_support">
+              <group name="config">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\config\sli_mbedtls_acceleration.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\config\sli_mbedtls_omnipresent.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\config\sli_psa_acceleration.h</path>
+              </group>
+              <group name="src">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\src\sl_mbedtls.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\src\sl_psa_crypto.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\src\sli_psa_crypto.c</path>
+              </group>
+              <group name="inc">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\sl_mbedtls.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\aes_alt.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\ccm_alt.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\cmac_alt.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\se_management.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\sha1_alt.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\sha256_alt.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\sha512_alt.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\gcm_alt.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\ecjpake_alt.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\sl_psa_crypto.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\sli_psa_crypto.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_mbedtls_support\inc\sl_psa_values.h</path>
+              </group>
+            </group>
+            <group name="sl_psa_driver">
+              <group name="src">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_psa_trng.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_psa_driver_init.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_psa_driver_common.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_version_dependencies.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_builtin_keys.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_key_management.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_key_derivation.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_aead.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_mac.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_signature.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_driver_cipher.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_transparent_driver_cipher.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_transparent_driver_hash.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_transparent_driver_aead.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_transparent_driver_mac.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_transparent_key_derivation.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_opaque_driver_mac.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_opaque_key_derivation.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_opaque_driver_cipher.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sli_se_opaque_driver_aead.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\src\sl_psa_its_nvm3.c</path>
+              </group>
+              <group name="inc">
+                <group name="psa">
+                  <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\psa\internal_trusted_storage.h</path>
+                  <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\psa\sli_internal_trusted_storage.h</path>
+                  <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\psa\error.h</path>
+                </group>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_psa_driver_common.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_psa_driver_features.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_se_version_dependencies.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_se_driver_aead.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_se_driver_cipher.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_se_driver_key_derivation.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_se_driver_key_management.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_se_driver_mac.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_se_opaque_functions.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_se_opaque_types.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_se_transparent_functions.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_psa_driver\inc\sli_se_transparent_types.h</path>
+              </group>
+            </group>
+            <group name="se_manager">
+              <group name="src">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sl_se_manager.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sl_se_manager_util.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sl_se_manager_cipher.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sl_se_manager_entropy.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sl_se_manager_hash.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sl_se_manager_key_derivation.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sl_se_manager_key_handling.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sl_se_manager_signature.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sl_se_manager_attestation.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sli_se_manager_mailbox.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sli_se_manager_osal.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\src\sli_se_manager_osal_baremetal.h</path>
+              </group>
+              <group name="inc">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_defines.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_types.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_util.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sli_se_manager_features.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_internal_keys.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sli_se_manager_internal.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_check_config.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_config.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_cipher.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_entropy.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_hash.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_key_derivation.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_key_handling.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_signature.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sl_se_manager_attestation.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\se_manager\inc\sli_se_manager_mailbox.h</path>
+              </group>
+            </group>
+            <group name="sl_protocol_crypto">
+              <group name="src">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_protocol_crypto\src\sli_protocol_crypto_radioaes.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_protocol_crypto\src\sli_radioaes_management.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_protocol_crypto\src\sli_protocol_crypto.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\security\sl_component\sl_protocol_crypto\src\sli_radioaes_management.h</path>
+              </group>
+            </group>
+          </group>
+        </group>
+        <group name="radio">
+          <group name="rail_lib">
+            <group name="common">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\common\rail.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\common\rail_mfm.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\common\rail_assert_error_codes.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\common\rail_types.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\common\rail_features.h</path>
+            </group>
+            <group name="protocol">
+              <group name="ble">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\protocol\ble\rail_ble.h</path>
+              </group>
+              <group name="ieee802154">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\protocol\ieee802154\rail_ieee802154.h</path>
+              </group>
+              <group name="wmbus">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\protocol\wmbus\rail_wmbus.h</path>
+              </group>
+              <group name="zwave">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\protocol\zwave\rail_zwave.h</path>
+              </group>
+              <group name="sidewalk">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\protocol\sidewalk\rail_sidewalk.h</path>
+              </group>
+            </group>
+            <group name="chip">
+              <group name="efr32">
+                <group name="efr32xg2x">
+                  <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\chip\efr32\efr32xg2x\rail_chip_specific.h</path>
+                </group>
+              </group>
+            </group>
+            <group name="plugin">
+              <group name="pa-conversions">
+                <group name="efr32xg21">
+                  <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\plugin\pa-conversions\efr32xg21\sl_rail_util_pa_curves.h</path>
+                </group>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\plugin\pa-conversions\pa_conversions_efr32.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\plugin\pa-conversions\pa_curves_efr32.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\plugin\pa-conversions\pa_conversions_efr32.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\plugin\pa-conversions\pa_curve_types_efr32.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\plugin\pa-conversions\pa_curves_efr32.h</path>
+              </group>
+              <group name="rail_util_power_manager_init">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\plugin\rail_util_power_manager_init\sl_rail_util_power_manager_init.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\plugin\rail_util_power_manager_init\sl_rail_util_power_manager_init.h</path>
+              </group>
+              <group name="rail_util_rf_path">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\plugin\rail_util_rf_path\sl_rail_util_rf_path.c</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\plugin\rail_util_rf_path\sl_rail_util_rf_path.h</path>
+              </group>
+            </group>
+            <group name="autogen">
+              <group name="librail_release">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\platform\radio\rail_lib\autogen\librail_release\librail_efr32xg21_iar_release.a</path>
+              </group>
+            </group>
+          </group>
+        </group>
+      </group>
+      <group name="protocol">
+        <group name="bluetooth">
+          <group name="bgcommon">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\bgcommon\src\sli_bgcommon_debug_efr32.c</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\bgcommon\inc\sli_bgcommon_debug.h</path>
+            </group>
+            <group name="lib">
+              <group name="build">
+                <group name="iar">
+                  <group name="cortex-m33">
+                    <group name="bgcommon">
+                      <group name="release">
+                        <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\bgcommon\lib\build\iar\cortex-m33\bgcommon\release\libbgcommon.a</path>
+                      </group>
+                    </group>
+                  </group>
+                </group>
+              </group>
+            </group>
+          </group>
+          <group name="src">
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\src\sli_bt_advertiser_config.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\src\sli_bt_connection_config.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\src\sli_bt_dynamic_gattdb_config.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\src\sli_bt_l2cap_config.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\src\sli_bt_pawr_advertiser_config.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\src\sli_bt_periodic_advertiser_config.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\src\sli_bt_sync_config.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\src\sli_bt_accept_list_config.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\src\sli_bt_host_adaptation.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\src\sl_bt_stack_init.c</path>
+          </group>
+          <group name="inc">
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sli_bt_config_defs.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sli_bt_advertiser_config.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sli_bt_connection_config.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sli_bt_dynamic_gattdb_config.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sli_bt_l2cap_config.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sli_bt_pawr_advertiser_config.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sli_bt_periodic_advertiser_config.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sli_bt_sync_config.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sli_bt_accept_list_config.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sli_bt_gattdb_def.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sli_bt_host_adaptation.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sl_bt_stack_config.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sl_bt_ll_config.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sl_bgapi.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sl_bt_api.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sl_bt_api_compatibility.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sl_bt_stack_init.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sl_bt_types.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\inc\sl_bt_version.h</path>
+          </group>
+          <group name="bgstack">
+            <group name="ll">
+              <group name="inc">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\bgstack\ll\inc\sl_btctrl_linklayer.h</path>
+              </group>
+              <group name="lib">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\bgstack\ll\lib\libbluetooth_controller_efr32xg21_iar_release.a</path>
+              </group>
+            </group>
+          </group>
+          <group name="api">
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\api\sl_bt.xapi</path>
+          </group>
+          <group name="build">
+            <group name="iar">
+              <group name="cortex-m33">
+                <group name="bt_host">
+                  <group name="hal">
+                    <group name="release">
+                      <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\build\iar\cortex-m33\bt_host\hal\release\libbt_hal_series2.a</path>
+                    </group>
+                  </group>
+                  <group name="release">
+                    <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\protocol\bluetooth\build\iar\cortex-m33\bt_host\release\libbt_host.a</path>
+                  </group>
+                </group>
+              </group>
+            </group>
+          </group>
+        </group>
+      </group>
+      <group name="hardware">
+        <group name="board">
+          <group name="src">
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\board\src\sl_board_init.c</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\board\src\sl_board_control_gpio.c</path>
+          </group>
+          <group name="inc">
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\board\inc\sl_board_control.h</path>
+            <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\board\inc\sl_board_init.h</path>
+          </group>
+        </group>
+        <group name="driver">
+          <group name="configuration_over_swo">
+            <group name="src">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\driver\configuration_over_swo\src\sl_cos.c</path>
+            </group>
+            <group name="inc">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\driver\configuration_over_swo\inc\sl_cos.h</path>
+            </group>
+          </group>
+          <group name="memlcd">
+            <group name="src">
+              <group name="ls013b7dh03">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\driver\memlcd\src\ls013b7dh03\sl_memlcd_display.h</path>
+              </group>
+              <group name="memlcd_usart">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\driver\memlcd\src\memlcd_usart\sl_memlcd_spi.c</path>
+              </group>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\driver\memlcd\src\sl_memlcd.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\driver\memlcd\src\sl_memlcd_display.c</path>
+            </group>
+            <group name="inc">
+              <group name="memlcd_usart">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\driver\memlcd\inc\memlcd_usart\sl_memlcd_spi.h</path>
+              </group>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\hardware\driver\memlcd\inc\sl_memlcd.h</path>
+            </group>
+          </group>
+        </group>
+      </group>
+      <group name="util">
+        <group name="third_party">
+          <group name="mbedtls">
+            <group name="library">
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\constant_time.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\threading.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\platform.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\platform_util.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_util.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\alignment.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\bn_mul.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\base64_internal.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\bignum_core.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\bignum_mod.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\bignum_mod_raw.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\bignum_mod_raw_invasive.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\cipher_wrap.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\common.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\constant_time_impl.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\constant_time_internal.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\ecp_internal_alt.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\ecp_invasive.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\entropy_poll.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\lmots.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\md_psa.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\md_wrap.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\mps_common.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\mps_error.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\mps_reader.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\mps_trace.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\padlock.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\pk_internal.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\pk_wrap.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\pkwrite.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_util_internal.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\rsa_alt_helpers.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\ssl_debug_helpers.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\ssl_client.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\ssl_misc.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\ssl_tls13_invasive.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\ssl_tls13_keys.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_client.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\cipher.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\cipher_wrap.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_aead.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_cipher.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_driver_wrappers_no_static.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_slot_management.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_storage.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_ecp.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_ffdh.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_hash.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_mac.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_pake.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_rsa.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_se.c</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\check_crypto_config.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_aead.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_cipher.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_core.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_core_common.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_driver_wrappers.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_driver_wrappers_no_static.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_ecp.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_ffdh.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_hash.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_invasive.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_its.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_mac.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_pake.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_random_impl.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_rsa.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_se.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_slot_management.h</path>
+              <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\library\psa_crypto_storage.h</path>
+            </group>
+            <group name="include">
+              <group name="mbedtls">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\aes.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\aria.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\asn1.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\asn1write.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\base64.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\bignum.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\build_info.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\camellia.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ccm.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\chacha20.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\chachapoly.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\check_config.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\cipher.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\cmac.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\compat-2.x.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\config_adjust_legacy_crypto.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\config_adjust_legacy_from_psa.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\config_adjust_psa_from_legacy.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\config_adjust_psa_superset_legacy.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\config_adjust_ssl.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\config_adjust_x509.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\config_psa.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\constant_time.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ctr_drbg.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\debug.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\des.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\dhm.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ecdh.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ecdsa.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ecjpake.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ecp.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\entropy.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\error.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\gcm.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\hkdf.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\hmac_drbg.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\lms.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\mbedtls_config.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\md.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\md5.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\memory_buffer_alloc.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\net_sockets.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\nist_kw.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\oid.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\pem.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\pk.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\pkcs12.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\pkcs5.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\pkcs7.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\platform.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\platform_time.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\platform_util.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\poly1305.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\private_access.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\psa_util.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ripemd160.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\rsa.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\sha1.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\sha256.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\sha3.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\sha512.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ssl.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ssl_cache.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ssl_ciphersuites.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ssl_cookie.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\ssl_ticket.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\threading.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\timing.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\version.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\x509.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\x509_crl.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\x509_crt.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\mbedtls\x509_csr.h</path>
+              </group>
+              <group name="psa">
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_adjust_auto_enabled.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_adjust_config_key_pair_types.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_adjust_config_synonyms.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\build_info.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_builtin_composites.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_builtin_primitives.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_builtin_key_derivation.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_compat.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_config.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_driver_common.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_driver_contexts_composites.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_driver_contexts_key_derivation.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_driver_contexts_primitives.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_extra.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_legacy.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_platform.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_se_driver.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_sizes.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_struct.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_types.h</path>
+                <path>C:\Users\Nguyen Gia Bao\SimplicityStudio\SDKs\simplicity_sdk_3\util\third_party\mbedtls\include\psa\crypto_values.h</path>
+              </group>
+            </group>
+          </group>
+        </group>
+      </group>
+    </group>
+    <path>main.c</path>
+    <path>app.c</path>
+    <path>sensors.c</path>
+    <path>rc522.c</path>
+    <path>..\common\protocol.c</path>
+    <path>..\common\sensor_math.c</path>
+    <path>app.h</path>
+    <path>sensors.h</path>
+    <path>rc522.h</path>
+    <path>board_config.h</path>
+    <path>..\common\protocol.h</path>
+    <path>..\common\sensor_math.h</path>
+  </files>
+  <SimplicityStudioMetadata>
+    <metadata>eJztfflz48iV5r9SofHuD7stQqSOrq5te0IlqcpcSyWNpGqPw3IgkkCSzBauwaGjHf2/b2biIAACYB4vKdE7jraKBJHf+97L6+X18p97d9Orm8vp2fT+b/bd/ffz6bX9+fv08n767W7v097f//mwN8uIl5LgCjlxmFyh6GHvE3168eX2cHL1dTI+PZgcfBkfTI6mV4cT+tvD3vhh74eHvbtL+/P16e25/e306oI/f3h42Pt8e340/njwmX1uvnZ78Uv11unBYfXCn+mPfz29vSheO7/4cvr98t6+/WJ/Pv12bk+ODg5qUltv332/ubm+vb+zx2UCgXf7oL/857X95fbiP/izw4/01wP2Qq7E2fXVzfW3i2/39tnp/enl9Vf75vbijn6vIZxd3U3v7G+/TM/sX6a3999PLwd/tP98cXp+cWt/mV6uDOj4CUns4Ik49hOJ0wx5o2Vlq6vPF+f3l3eUzLcv06+rhD8nnu3PsJt6ie2EwZwsRss/lcyvLq6ub/9m31xfX9qX069/vm9m4tn1+UVNu5vrv1JKV6ffTr9e3PI3o/AZx7aPArTAcYPGzd2pfXb7t5v763VGUYJsJ36N0nCd0e3plFH5bF/RnJ7e3F7fX59RckUG8fQHjXe/39M/N6ellNxuleYxIp6dpfRPhNaFtfQ7u77NGTphjHveubu8uLi5n14VMhIP4yglfqH93eWUsqIV6fSClqWL//g+pQWBWuzuL9NvX0vb/v5DVbEuySxG8esNSpfJXRrnOb239vsX4uHq9yTNXBJ+shL30YriMA2d0LNmXobTMEyX1mzhhL4fBpZHZhaDcS2CYouqlOKXff/wcPVGjD2MEszeLJ+N0IeN+EmKnEfL87gElrb8jRk4jUPPo2UCz+PDyctiMrapdLuQJIDeSTi1l2GSWkvkNTjTx8izExwTnEw0sVu49FEb0EPpPIx9C/tu/GQFT/5haQD22T67OjxkuvYlixF9ZvHyyJKhLA0XmOcSf1aTz7/32K+jcHxDPk5oyfj7P9Z+up79ip20WbKIu1bKpoHjZe56CaM2ZOmtvN5YH9rPSx3WfvgwpwX2k3VOTUD8yCMOSV+t8/A0mBxMTqyi9HWb6RzT5g1bd4SmCoNLNEusqruxCqI9SQtcEjjW5kIs8bIYYFUr1l5foth9RjG2ZiH91AFXKkBLMlfe8ULnsWxVpd9P4r73eTdjndHGrduSFVE3Jk84LvI9i1FKwsAO6SM7eQ4HCBXpXDzLFgK8XZ7XAormVc71EftH4rVkYidkESAv6UnhE9f1MNd5wWql67uCbw4x6C1bq9cYRP/vbWEDEguTk4mTRL6AzUmQ4jjOolSifHWnQfSNDeloKxpj1EGrXdJ8ahHH5UXXSw7Gh7Mf3eXBYS+8k8WsRaH9OzV1FAY4SK2am5NkUURb+LV2SwslinGCU12wNUsw38RKlyR2qYcSU4QiBXtzvYb2vu3lDb6QlUVzg72Xf7SzhErbkNv01TB+lShWrQT97VZPAtoMs35mc8PB++rNfBrO7OD7PZnN/NqyPvambvkBg51h691av9PXB/alIBjjjweT8fGRZMJnf5b1tZ59aX57Rk+CBJ0liSzu61ilx/MiKS0hLm0qvUfBZF62IIEVoX1ar2lOJbRrE9WvM2nlqEmB1MYl9VJnk4D01bNNQPGctgnUFZEqtCK978ak/TW3KN3UR/KcJSJDfWJZC5PXJMUiPdlq6KVUV4viUwxEBVof2hh76JXL4s4z7Q9C7wm71xFzjyrn+e//ZENypvHUZZ8+sT9sXICfoxHtM0eVMdgPP7A/HknSXxD1JROegDnyD5Vzzh+lcYb5w5AL24Q8+nLzfbJ/UAl4YuBVkpMOwWxuh/3+z99//2GTAsyOrN0F518Cj6aOc3ZOkEfHEj06jN+9DmdntGBc4ifs9ahwuBsq0HKNUrx47S1OO5AVvBW6y2b4hXlxrN2+8IhPAj6w2R/3KMakvHvdLsMw+h6wSRcSLHZblS9Z4PD3AqrLzmtzFrr4Ktz9Anb/GuHPKMHuqUdQckoH068JSXZbp7uU1nznzMuoqxHvfEmbBnSYnfGqc+cssZvtflPwC+35w5j8NtxAz5GXvH9dzpgrs/grioPTGF/E8Y4rc4mCxVkYMNcYBQ7u0eZAUxNahB8N6JHDjqbs36kzZ+sqPQr84eb2+v/a59PbP9Sm6lliNuUwIs58JxS8psPUmI6Pd7ktoIOBixcH56OsyU7XHqrK7f391KQSWyhXlM5AxdlGmWJ/9/cdP7eWfrZcvNBBTjGO71FrSKUmHf76/e33C/bv77//g/75x94PHXstiu0MQ3stNJeKt7JaqDUZsoXiescW5s6Q532NUbQcKLmapRYlCfZnJtqPCnl0+p+3eD5lyzHUD9/ZVoTmAVWG5kvcN71z8LIDDoRmq/EueqSzs5swmQbubRgRg+VpS3NVxC+GDN/CO/Ibpm4qHRkhEqR9+bMruhWZ9Gw0k8xWmbPY+R6QlOVL71SibqXfShNcr/ZnS+w8/mLSn9uGStTluHjBzo7XkVv8XxmJ8Q1b2ElfI2yyzm+loJ2zbTQ9SgB42dtYh/p6mwVsiY56mHeYLefs8CoCHbx98UKU3mEfUaUck+XLeFP8maTXsYtjY03xFvwvWtMXMfIvgjR+vUQz7OVFbGezhSt1H2dJ+lsY4KnPNgyVQ7OsT61/+7d/Y90qQR7tWF36bRdatkvqqKUXcRzGyYVLetd4D3QL4Ta6nbvUpSNi7gjsbMnLB2QXgdvXGOzCcOwyXNxil8R3r/4s9Hbb45/Sts3BSRLGV6GL+/xL3T5zGx7A9dfP2XyOY+ze45gtuXu0LYt6m7Ndcc6oy3yO57vrAnR3oD3qvGtNzkPWeu12RtCm63uQJdj9EqOFj/8F5itiHNEW7JIEfZOtu1LR79HsLkIOCfpGYhNNJbZQvPhAchrMw4sAzUwu3GxBl1v0/Jn2IvlCxy62V3TwdeqRRdDD/f2Pg6nLS+lj98aj/fvZEvVtaNDVZAuF6TpKV0vLX8K4dzvDrrRWjcnJ3nnJXVDkDCX4DgcJHdo+kfTVXJu1DW1u0AJf4mCRLnv0+LgD46vTLA0vyexfoA9pVPtTzwufd1odOhChfpahJUjjneE0n736pSS9g9MP5yHVo4f7rnjsbI/iLfZR3DeLtQM65Kuk38Lz14CVqp3OETqCKjba7Gi9Hlzo1fUNt+KCTBdBGON8fncgI3bGN2RbkAd7753R5JJC/hkjF/eNPXaj42ZbIhJ8Shut/gnRd68JVeKMNlreLq8kltukRSdE332mlLOK03JpkO+K2mlt8m2ceYAhc3M/23BT2MmwO+wM5MgoxS+ppiZbWavGKD1NqNtoJjO2tJATh2wWK9npBixK+fTVL/Nd79uvA+/1lH7rW4qG0GMb656392c8bgzbr983D/eH++vry79M7/kxo4fifyRwyo/Vh/NLMrNzPPsbO3hVBP57t4WSOgVfMs9jY4AdL4/c1+xf/dmJE1T56J7vt+lR492rMHWc/NDuOU5Sg17/No+D9peqXagX7CSKwbq9nU6TDr/MdpnbcozLc/nGx/cbFGJ/L6ODMe/yQLTLIh6zg1Ua1bN5FSH+9s3pLQvN+8AO572L9qDYLMGilOz81g8WuSeKeAQPvGmj9G6MO2krkauz0/lCe51yE4i53NhC8Vo7fLPTZStvrfNllx3fS5iPTowuRW7tKFS02y3WZbgYnl7a1hH9G3RwzCdPgJzm0hdQKF4NOvJuwBZy7S8YR8Nb101nGUAu/Qs1aLQWFTtejB8r2sp4zUtv8YKwgFd5CIidzhw6bhM4fb8jyhTT6GxKwEzN38bhoc+vaf/2nS9f3rUG5WLsLWZRfTFThR+O3O1iVUwxJXnUsTDe3VpCs+Ym9Pr2gB68jMcHkx3YbUx7FLNxk7ajwy84wCY3XmxtVn+3VSjDMBms1VsZcGU0qeFzQtvrw/vDO75/FWjVvgrd7E0Du0HMP7IAlT0q6J7V2trCyvA8yq7U7VyVzGiksi1O0A903ruhCa0c/LTDL5enu93a0mHfFY4X+DyLvGKqS6Ou9EdovLo+/355UQZojLEfPmEWEJGDriIiXrwUXXEzrOJdmMXO6qmfN657/AbE/KK0T1d5i/vhxfeC5FPx9I+M2DJNo0+W9fz8PEqIh2YJy0YrSayb/KUR5pcU0jc/FOL+WG+kPxCXf8+cUS53lOA0i4pQ+AXGTZikn2lid1TezWZPRiQ/0Pchcv0G4p8eHugPwYcPP/ObifjlJx8ilLJYhPzF0f9if63ivZ+tlo75pYtlvue5zgrTv4RZ/1UMyq6+5Ldd5ZeoVTdmclHFT/zyMpuZyeYXvXW+tMjfWf+B35Xo4jmifl/nCx2Xg9Z/Tjx7dd8kcumAPSUJjje/2/cCu5OvvLiy96X8RkgqD0Vpfhtez5uNq/jsMHGI56E07OXXfD+NMe59kxm857c8H5LnXpPl18PZJEi6jc5eaV/yZieT3neLi93ye8HsJ1qH+l5tXz3b83NxFWDfW7VbyAbeYZeDDf9aqib2VowXA1ndvLip56XO+2f731m7C2pzmuLap74XV7ck1d54N+1m5uTrhrvbXpbB4W/vL+yz8oKppMiGnsjx9Z/qbdTI6f9pufYTb7jKlpSVlfXk1Y1XtoNS5IWLdRj8xH5eosBlHuIaQvPntdRVu9IlvdbosJsC2kaptyO5gKQDo/1GPwavLiLC+It5W7J6vV9y5+tr6M2q22dP0moP7eKnNby1F9MYBQm7dGEgCes6izK6GZ/3s2svvaOW4R777A42vPttA7MtFRgxX4X99m6MXIi4win1bFL0/i39sLe6UNpO3Eebsj0anYwOuu5kRhHJnbfRC/2Ym70zm6KorKj0U15TKrdw1af6bFt//l4prP01fzF2jieT4qf8c/48wUESsjaiaunrT+rvJI3fy9amT/WO+6Xbjq0GAm/bpZKzqxTXPOtFRMJSKwWYWg+zMfnm26t51yhs1mG8gibDk+PXd8vuyt9NIiLJsYZZwahBtK9iXrFySULb5Vd12AFtlSxY5EChrT5EpeEw1NC16o6fkMSuJt6GTbUZiDgOmwLThSnurNXB4YNQ//BQA8OPMptq8/RRAyP9jTcs+GVT01SBnPMBpnVH6FthcEm7UOviy+3h5OrrZFzB8rt8/cVkbCPHj0xB400tjyryLJs7xqBjJFwA5bFTU7wdPzOEzGYsgnloCt1HVELixCRKQ+EGRFZI5G3yDFShsTG7z2lbbcrqi8iJTZVE7gCZg7ZZtHBD+Mu5OZMv5y+moMnEVF4S5BqDdpCzxIbAPdqsGIR+mSFTTVUJzya82Mq4KTGYT5WaQjdYjzxz9ch7WmwaRKhC+4mpehRtHDZrINsJWQTIMyWBukOmzJJgHxFvFr6YwjfW7yeviTNfGAI3Weszk9WeD6INYT+7oSF7o4PJwXxMQYh/OIEV4RdLiaCotOylFLniDwKez0FaCbsGMYtq4ILTDkLgbeKC2A7fJlLOI7EdXeKlrJU2DX0i3Jo10842zjz2JHRCF9uOR3mTOXWoUolJjzYQ+6aaNhYuhc2UOMiEx9rNlAnb4KSYNEVpJtyjtdPGJBBuKxppCUBmFbN3RTGVK+LV9C3fXRGn+MVXQ8hNr5Y0N59c2irUUG22N4w3TcsKohRbH0TBislUvg2lBKr2pCiBFJZZgQgapwDJl55LKvk3SR4FREGkgBBkgX03fqqXc8wKuSiBPHW+A4unzj8qJ08mpb9abuuSdF8biMwgBSEpa7CNX5wO+yAnuZG03PKgA7HAAY7Fe6UuiCUSnjrrSW7PaZu31AFhe8cU0ntkxv7PIc6uDg9tts0WScOwgtDazcfKu11s1JUvHBXgyjgaINw4wumZTXhF9aWm/psJpdykRlKpKfBWSolqXEvnLImalhIz6u10fEEMqVlIzhNrJRV3xNYSyrcVNQB3JuwUNdJJzJ430knNX7dSis9ONxJKTLI200lMoTYSysxhNhPKze010krMU7XT6RR6iUmsRroY+fMsUKMcK5Y9mUmrRsJErXJKzDQ100nNI7WT0tG0RlKtxkS99EpNEjVSSu4YaKSVmT5aJWQjQpVehvX7Zect1esXCfMeWCUlo6qUjnVLKglZr6KSDisSzXsVtZQbN311J2S9ilI61quoJOS9ilLColdRSct6FZV0Ubxpr1l3ulixAPCmXSVholbAi3ZWJal6ZuSNpEpK3tAJJvSJ63qY70BjR6SsmR/xXaaijd1a+sifh4Fw495O7vquVex2Y5/F9tANo/nCa4Xt5Cz7XiPxtd12emaIJD95xj7aAYrj8Nk+efmoqtAaYshib9sfAREzf4Zje3zyMjlQxSwLknZ6RbtXf7QIcABdBmzJwEd6lsiPLpLY8YRbrwGc0BPfvtUPw+KP6pOJQu91EQb6QDF2UhQsIAwkN/cdI5eEFj/8xhBW56tm/FmMPYwSXH3n614v+Y6duPxVdKqrJYtNmOQrmFYJ+5L/yn6xkwg7bP1CNK/b6PlcMfuuj1DMRNmYhX3i6yvCbeoA6ByjNItBoPy58ChqAEWqs2jhRF62IIEVoX3a+xajnKTK2PH60c0sfgIWlh8ILb/mZVWxHkgIgNaA2SXPCYMCTFmnjq3Fe+gI76YjvnpaaUkG0rk4gtx5LhlKu0EZinqsjozh/Cn9oItFMMYfDybj46P8x9V3XeSEuLQH9R7zn8pvuqjP/ixL8uf8oy7eb8/oqbAm/yiKl2BaG+nPjWPL9GlZYKutBtUTc8g2O86YpFJbERSkOCx+efOMoRExJFoatZZxDST3/CpIwOyQYiS8eUJBwlJirVcBnkfvCOjY9BG/mjQUhafZEZMn05WDCeKn6CU2FimI4TshmFtrUIaUn6qAz7pCYHhSx5d1/FVklOXXpAzJnc8bRZS7t1Y9kqCvI4/c6JHMSSm6CnMCynbWnISlxLYRBfhW+2dWUNX+mROzav/MyeDtEyx8Z702KCJMAJumHnx7hmLs41Rb0iqqVpJF7FigVYWDWoWVQY6DPRxDdONC8kI/IOzyDiy+WKEijkW1Maoa61cQpvYT34Eohe04vjlsHznGwLHza4QesTH8hUHDVDXRN1E8uYQlGpujv0ST4xOT8MfjiTn46rEp+FVISZMSeNxZUzoQk0qU0U+KXNDrR3vhawqYkUAgRZQTWgXeSkTzuXZeCMqx+Xwbwvq50yewFFBvCbcpS9uQNO/Loxu0ytCvFl//MgFczbakcZak2LWTNIypIiZkMXttS15Zh/JHknuuFYUAzS50iqH9eiEFYSS8L0VNAsg06wYZoLNvArLMVc+mLOqXGhIQRui/Mmyz3dA8SrxZMRAzfX0ieADQiA4Rg9S4OnVZJnUqFmNpmY5w4OLAIbCiap4HSRObnzzT7tPa8F1NplkhMqvGsiLSWHu+qRO71RQblVDGwOVrIUYlgUyYbpABOuUoIAvS/xuSxRp9owKg5jb7xBSNvvli3RRktMw1RZnLokLOVsp2vTczn1kd0ozmWIc8gDUQCWnmCkld2FZKSqc/Iiwq5vFYGjd6VLFA6g/FPRxRRKndXEOwBJJpGVqjgahlzS5Eflo8Ed4bKAEs52ZJwQKSJuvmgMi2NmzJWha7uNilBM+/JswqxS8RrdSseaQGYUaptuDK2qYlqIpCkt8rIxMqQQhxRVsTtop0UiOqp3oTsUZUEnbtRqB88Yu+kYeTDuhb9hOJ00zeCN3YScc1RPrIZQiXtQuOJOP9bJJAAMgXl45U1ii+Q+HYmcRJ4M1gMueKe9AIELcyk0uDyeZpD05OCgxM5oxhida8lKoVp0mxnIlgSsaA6oGO4pDde7RyMIrfy+dQ8GUVbMHbSZrNpH24lpDV7QB1kxvAtN3XAPm0VWUbJWJZV1dCThSG0t2BEHBRZsxApyheYN360yooMBWoG1R6NjDHbhzUqFaY6w9l2W5GzCOtQeASSKrlBG4DUcucXYiF8vC4al5+F3DLqrR9YyNhiQXAHHp1G+AqYmT5RBuLwIBV8RQrLEn7DWHxLJGK9SGMSrscE7AywReEQWHsSlqw0pnO4zxUJTEPkaMyldEJxK7sxgnb6Si3WNqALM1X4yZrtS6gFjdJyMzFLGBDoW7+TVa/AqOgVWCo8Whg8Kt9TnweUzAZhtt8Y5tc6tmiFVm2fCDWuQ0A8gAJ7F5ni6pl5cPGff/wcPVG7eR5+WzTOfMBeWX1aiogdgi2CzZJkfNoeV5ZZGapk8Yej9RIs2xzaz2IWYSTbNy0zK58Y9630gH8Dmmdts8vZbZow9MwfzG5hmOCad8LK6slhz6SF1DmwQJtvN5tIHVq6ycvQtORGfFoWh0wr3V1thIIL1FgOCL9yBCK0L6HIQDB2Gl9EIRnkuPQ/tVmoaU1DZPD9dyXroZW3B7r4rmynUqcADvrt6qroZVD6AVKU3cGgVggUT21YFo3yGtheRMHRRC6Reg5Bi4WbMI5dGkOwMImr4GjjFPeJdpoHKQ70qpb7qyYWnBrptJBW69QOmjdFUoHsV0TdLAaNUEHqKcmaEH21wQd2HpNGMZhJ++sdElil6oXp69WsXGe1av8Ls7i++Y7KcWhYrIpPq84VhJsumtFCus5JhvnTIQBZ9QRPNkU1UMcjSw23/ohjsacWFvgfkphRAf52PPgstZxwJR1loj+NzmAxWPB0uAQhSN9iGOK7DcXR9u8BVsci48q9iejTUftJRC5p4ncXzPac3h4gZxXsQM4eiLmceizrUJmhLA9SFxCLs2ckCSjPVGCU6OCkmTT/J8i8MvxwU/AyLBZSl1Ktk+e+GBdi5PGthtvvDxAGE9k/ksCDMxXcJdgnQB23E3xdWSw4ApIcS4aDm5TnFZxKKGgR+JwAqfthMEWcO7B8tHdNHAXx2In6CFrpueDVabyUCysm7ExnLME0jEYVL7MPsvmc7aZ2/NCMOcloN1kEjqPOAXLmIBNEjw+Q8GFBCxLoo23WYhDbdpeKYHkJONN8Til0MDKHQP7EQysWE6DxgP1RCpQgSBj4qB0aDU+PIDLlnwzBJ+US8CqLfOcIbWOCa1u7vgEbJwawzkpLDwJINbk+AQQbdNtgTJYx3AtC+CAJ2GHBJCzBKu2HJBPECQZSeEcdo4bho8ElGlKWH8LhZguY4zczWEjxQGJD4gmtiwoDAc5OmZYthODFesCDyxnc7xEe5DBwmrAzZAyNJi5qBVSOffBLjiwcYBmHtZ2+tbRi9kQdrQuQkQsUKm6mOQ1CINX/fFOTUB50Jsf7UsgGroOcKmgGyoCqPvik5Rsvl9ABlzo1kE5QIhhZQ1QJsiMEm6Q4pc0MVM42kKMFZK2ICOFhSLH2r5kDQ9mnrkGCDVWqkFWcQIgMclvoPmSpHHmQFZi6BZeKOZdLyC/pid+tZBHFoFAlKGNQPmSrGgw6c1wfE3WFrg/WBTKD5W78XUkO0bKk0rdaNRyTyghG29t2Awb2H6mbf9i2RSi/6kgRUIxCKLYz/HGq8akoHR10+pJVyj1BS1d7epgNkMBpQdW07ETrYLsbQ50KogHU5eKZRp2e5u2np4fqs9rlyC+q7OAWkOBKPR+lGi6kHUkrTWsOhCbglB3LepI1DNztMtQhFyBCAibYR7BahyFgsj+6FFrT1cFU/qXmu1dc7pcF0w0mq0EkkjkI2k4XeOv4GC653VAQIYe2RwZTQoQwLtswQE1iDXUYhTKaizbSmQO2Q7YqIcOojedeYSRAacH25cBx1hjl0cH2nzubooHJg0Hx04gWpk0HBw7KC+uDqnvgtXQNodfk0WD48Y3PsGR09lH1QEXo8ANfZBRSR2VusZwKmus8XagJZC5kUDmReKFZdAkgcijOsiAnIsg7IBchcK6CyFCOaDsJTCnP2a383ipvcQehBvBV6NzfwwAKT9jDUjNJ4l2Y8qXx71kfAjWEa0QBa6K3Ii2WmynZe0fFMkP3czDD3ufHvZ+juLwV+ykn66u+MMPL74XJJ+Kp398eHjYW6Zp9Mmynp+fRwnxEIvUFPqUonWTvzTCzJ9lb34oVst4sjTO8ofE5d8zZ5TLHSU4zaJRFerzjn89D08DqtKJPRkRFPOEkes3kP708EB/CD58+JnPcvMroj9E7Na9OBc5+l/sr1W897PV0u1P3IwFR6o9w/39h38+7MXYD5+wSx/NkZfg1UsXL3w2PaG//P0fq8d3YRY7q6fvwpwunqPMY8akKRbJrtrzYY8tpy9wYI0Sz+FDAGyNnHh1mC5+T4U4c8r0O2vvvmblXcTa+O8AFkIBLMqgL9h34yeLXaFQGox9ts+uDg95sBdBmNa94WWN5P0Ju9F9xY9/77X/m1XTyhdiSuPnaJR3hTSvtlcx/7H3w97d9Ormcno2vf+bfXf//Xx6bd+c3v/Z/uX0dnr6+fLibu/THq2+NBO4fVgwRKq8dfbJ+k5LVmJ9W2SvOPgfk4OvBNG/n1Fo3VV5d5dmLJfuzv+SWK0cPbQe9n7vFn9+xYT+/O/U9A8PH4p9bn982BuPDh726BMcOCFzFeij7/df9j8+7P071ZqpTfUu1KavBcjHf1xvDs94RS/y6oYW3M+snLfbRiaHQlEXjmrh0H8pUgm9V0mjL9H/fo4oCq8tdymO/kRN3/heUSuzpHrywZSOWtpZ5vllzlneU+pYfR56Lo5XQvLOd+298m1acFfvrqJCrpaD6a+0BWH3fWJaQ/OKxx6y6Eb8Ce+46vYZFtDoBwzJaMbWDhOHeLSBDOOtiUxjjA0Ka0a8tZ9oS2tS2sRJIhadrRElB1TKgrbyBjWghdpz3MJa5sTUwvWZE9IMVGlIDvc9inGJKRmNVRWDOd+MGGtEkOsj6r2ZrIJrwdWTick2OkSxW/rp28udPLrxVvqezuBJ0OLyKa/k2WQBX4/3Y1AYHzPwKctmK8Rvr9iKWLQVMfGcSjLroeTryEbgaWfHe1MqIS+BBitwPl+5BQnlBR7agn62cg+5/bjYfntD851+zWLC5POB2qdyhGKVvvQKc4ujl8y5xz4b6GPQ8UExRSA8QKjaUDYlTX+pBvOrLFjPF+kGushhWHDeq5VeTRmjDlTK7f2FfVbOjicmlKjm3m0HpcgLFyaE4CcmYIkCt7hCwqwAAwWpGrMYyOTmkAgFDjaS09UgLzfTdmSYsFUpg3sJ2zEZF5UP91YCjevWFgivIWn1uHbRem9DFL8ukO++NCd07YIHUw1EfhvvFozIxKzOURoVxz2fmD0bEWeuDq7jIVXexJu4SMULVzilw6EUvZ2fxLK3kMRWLv4/zIrhPQJaOdGzCNabM63k5VpZz/s9qc75+GMwTU/KO0LJhsElmiUCyXtALr7cHk6uvk7GwhB9bPgCsiRKd+uW37XBlxD94kbJtcJIM2i1OJnb0KoZxKr0snJiVhdqd+snRzalXXMWgbPtgpWj21PFJbN1mjcIEPla6YIOJgfzMa1dxD+cFL2Vqr0KflY/OEAmV+A2cvwImnEFCsu08hMBieaYoDxn2dwBJ1qCAjON8xs9gakWqNBcUxNmLVBBuTp+Bs60wATlyWYKi7gzoFxruLB8fUSxEycmURrG8LTX4GHZR/mxWVjOBSgoU2yg/GID5XeexA586a1QQbkuIieGb78qVGCuBN6sJSg4UzsK88he4HQrZFDOy7mJUluhAnN9MUH1BZ4pmcDXrgITlidyDRAtQGGZVoEgYblWsKBsPdp7g3MtQcGZvswQvP9SBzbCmK0IksDAMKxLAKwGuLoMGJb4CheWr5E+wjPSR3gm+gjPRB/hPS1ceKYFKChTP4HvJApMUJ5RDN8YFJjQPO2ELALkGeFbxwblze/chiZcgoIyTbCPiDcLX8DpNpBhORsY5yYGxrnJa+LMF/BUK1hQtmZ6WjP9bGamo83M9LR81wQ82RIVlOuzG8KX2BIUgqlfbJSEIlnHg1iGa6/uwdDsgjW6Cif8usCLIq+sH+pip/VUVqNJ4EisQre356A09IlA310cJSb5bd2rVKKZ0rF5kwi0EU2xRRJ1mU7oYtvxUJKQOR3gl6GnZTj0QChzIgCkejHULYWLy1VlTFOmUZdK+WORrqNVGqtUOiWjjAAnVxjKVDqSY4HGvS03lmrAO062pXFxR4eM3FUqDcnsDnBpwWUiHY1RmgkMq9oal6k2SxbvQ9Y2QMVabXhe/jfufyk0K+52X6XSK7t2HjXBl5XfTqtdliXlr1LplmVZwWUikyUqDUPPWSIi4lL0QMg4Fn0GKs4D5ucAheteRb6shWswkr5gDy9dQlIN0hs7mLSyq+53bJyEVy9PMo1cX741D+XXDoMM5GGhudVIW7VCnYCaxYt0wLIYNZvL2xDXIVTd+tCNbCcTcPPWcEFJQxI1UATAc99IxhvIc/nslh25m+i3OpoFxdwrPfZOQNgaAMgQgByBZNcB9hYdb0+JK44yv4sesjxWza8vEK7ITQ3KmtzG0i2uBV6EYx5lHnlABJuAu9TONCwsXENaxigqcBsLPrdgCDYBt5VbuXDxAzvCVuE9XBV2T7lEF/w67bQu4h01fmuRbN60/SPrkXXEi+1a0sr36gTVrWDrMYCEp1I2MR7Gfs8tZPuQ5oZjfYLWdvyEJHZAbWY/kTjNZBqzdRuz9gyx2YFO1K2cFttYlnT168N8Ty1PcVb/bR2ukoVEpS1SVHW1hqDdplSBBJHIlPAmShUMHK8EiFgiyew9uHtVTotXzlL/sk7WEGDLijalCkZ74AhDrAMHuBQDmEx2U8sWmtVmDL+3bVybXMSbjWa6svFYR4NZR6h8LPeV/kS9gRgzIvkyPCjnPgnaVW4trCZf2NbjPoAKbPcYpyheYIl+RcjYdVhgC4u3HUKmhVsTq5SPwlBifkbIniUkeO4v4CvaCnSXHAygQtZcdjVXxkTXhWVoKqwS6+ZcFIdMU/G+sgdHvsfc1NqUzGxq1lmiXEVKmHbrsw7/FqFS5CuOqNmUS2ZlsNIV7QDemf2sfaW+Htntbd3EBhXxUt5IVvYDa1i6bV4zAh4P4AtJcYUIS1R2LViAKdjSP2kBRzF5QqnANsohsgOgu+QCNMuvokWKnnUNy0RdAKS4QoQtYHocO8De0XA/P2rxtu13cdxDbj9XnqjaVdmE0C2oBRztrx2cJDZy5MbyndzWwXapXakbWLg6FHYoN1M3IczkkR63dbD3VFWr62jeuLpWPCRqRJVmtQ+6jqJdGFZX9TA3gx8eBiHXgANmSUsbC+wGx3MFCMw0j0AHR7TCA+YJWCqbeNoORRNYoplqU+yC2qmOZFXvVYxQnQiqowDmjgapNsw76joyF3vo9W27jZyDeOXM3y8r5iq1bpORI9ko9p9OfH4Xa6JDqQW0S1WxsKlwiS/UL6rgKvWuHII5u7qb3qkcgTljN90qVx61WM6dW5hYFHaxmUmuq8WIV6fq1yG0qlIOV8SZ1yBUQ9Dik/7Gb7jDLwIDlA4yzeQAliGOQ5sGDcOsAPTY8JOW/uGhGpV6ai0efpTxtvKjEo9G6l1pcNyYPAmN1jr2K8+yvkt+BZLDHCUobjvc3GXnelo8xWpzfi35LvWKK+Iby2lD72qbey35O3IB8yuu3nizJOcgXJ7y16u9f1XiXSpNBWvRolSoXG4UqxLvSouHfTd+Umrw+JW7b1g8cwKbyybX0Mrf5kVzlfA9l8u2uSZlNECItfPivmTh2IUNG/KyXtGx1rG2v6O+yFJ5PVYJ31HLLxxcCrC4NaOYsfhEotasBWCp0r0jY7Kb1N/QlPWL3EUtytJwe7YTa7nzDEyJAYhkm9+1JhK6rMsGtcT6TISmc7tYQJzhL4HsuYeSpTKPVXJ9NmKHWbuIyB5d1e1HtX2GeoUqtjfb+a2Non4ENwDzIoahIMuIErNGcqAyokRE9jC6bhnxyEyvjFAATvzs6vCQTxIjCbVpYqsLYFeGAz5xXQ8/I6Hp07XUCxnjd4woXF0v2SVJJLNuMlAMKBu2C9Rz3M3lfmU1i5mAepWuVVCxmjhv4RoLBKfvVMCXCkCvW2+lyk6npjM/ks8q/qdIqdVMMiBF8WVSbfks4qqPVK3QQtBn45DY8bAOmxWCPhvaOWtxKdPrM4lC73Uhsj2tn0wNQp9PjJ0UBQu9rGqA6HMSDRLZT0g+YGRvqyLdflatiq6DzpsGNfFlUoB6HHoi9yIOVOMSYFudyTwMUs3YMZw4w7EDFMfhs33y8lG+OHIiVh+WftbkoFQydfc/ghBsYEERzPwZju3xycvkAIBiC81YoWpH9k9fI5Fbqtr86ykVY9fSpoQtds/lhddTqgqPfGZ3BdmrhCCxc9XWN8T8SsgYzzTD+VXVAuNlZiY2VK4lUcwliiC46bMhVXpj57pYdoewnNAihYZIFlBdUmaRRF2oOxPwRxoyixTqIrG0abGuafO7X+WEVml0xBKBfQstqURur8KaUHYTp5zMIoWGSHanpqTMIom6UH7hpJzQMomGUCy4ubspF0tv4V4Xze6kkxNbpFAXya6XkxNZpFAXGUs3DrFu4yB2TKMpU/IoxrrQRLapTzQb+vxskazQKpG6YJUKA1BdBGN8NcTKx/NaE8uv3ZKTWiYxeRWDxgVNpRcnsJjGlOJL5qskuo6fnNQqjYYXtiSyupZJ9LxNSZlydyd2iuS7sJHQCn5Tci2hIgF2TkVe72Yqdd1Fr3hqlmjdG554+RTal9Qo0TpDbD5EELtUqpnHundKsT4S+fMskK3BtVTqooWPAzREKxwB6BnEyRpb6yKtAkFmL0pLuMpOlO6RpJzsIoXeSFJOJNZtOvJRoZzQKo3mSFJWKpHb/d05kpSTWaTQHElKyiySaI4k5YSWSfRHkpJysfzBzs6RpJxYyfvQO0WqeRvNhHpDWTnJknerdw9lJTs/3dZJ7A70pkzJG847h7JyIhPN7k7oLvKmRF3Dil4r3pQqfWl477BdWnCRSFewolexnlh3/kBOPkAjKRhduSFWPpJy9/yBnFTxm76NXevnUK6pyA61jnAyvHkPAxykGuduPNufYTf1EjvJoiiMxbF6ENnyIhE/+ziQqTzyYkEOOQ72cCx4v3JpV6tuJGtdVysnaw1Jklv03qhI6AckYvGfRZZQdfRoCQJSI0rQFvKiS8pbxCYFC+laKisSPkPQXGXg4xUwSBZz2zvxa5QKLMDJkm1iAxZJQ4Tb4DsdH7cqKnBVtgzhvAIGyFOEaSMscjxKimYNFYCj4/gGONZQITj6yDFBsgYLUYPLS9R82B6RF802NgTfJRobsGodFobl5PjEDM8aMAzT4/HEDNMaMADThZE6vwCt89j5NUKP2ADPFjK4rwHeKTWx4X0NaMJtcDgLPyEvE9mpqmLhFbZR30j7qGjOVjigzzAY3EUPjFQai5xs6M2clV4Np7VEBSz4uRThOM9yfFvg8LTFL0VSIq56O1Ivdeq8FOuqtosjHLg4cAjWGUF2KDAgBE6NwkKzjHgpCexH/AqvRY8McCUocN2nNKTGuhQjitBWjYjfc6aqSFMKuCIII4EzuWr0S2xw0nQMZYpzAQ1OmUf0STORnfZqxBsCwOk7/DZuU9xX6HDE0xgFSYRiKt+wEoOSjCq0FIpooa/OUin0haQyRlqiATlGlTHRQvWLMaOK4T5uWBScSmGE/isz2nV0SgBXwHB29EoxlROGWuM+IabUMNJsdYuAm9MgaWLzaGSAxNeAd2u5p33BX4KUgDqtToIUxwG7USPOkhS7dpKGMR2eaEwq1czP5pPoV2tIikrR6a0D21FnkyQwlXAci0RkkOFeQSpVWZWa0JtZ65MsYJr2wsNPP80xH9voTMMOk68LMDwFBarCgBAzcwXQ7FvYpkauhmiv0E1PMRlSYF2K6Uk/g4rAL1evzQ0ZYl9Agzup7EwTy1j4VqdLADh9wSAxatSl48hspl0f05ozfa8UM4qYyYROCe97FbTcD/N+lkDtFSfloRxu31vdxIQZdK4w7SwlngmyFTA4Y82ZiiHOwPMTdWgqOw4joSvnpGnXsMF5a01qD5EGncWuAwPNzA1xNzQt1xaxRIHrCYWKVNShLgBcA/01tiH68AtsdXSUpjhJzRWgFj6cp1AK8BHxZuELGPk+cHjmYSJ2Ja087RLZDGd7Rr0nH6cm2Tdl7NaM7oCvpG+v8ibeBiZ4q+DiOQk0nO8BvnVscN56Q4Yh1rCDtjX30QTlEhi+FdCeFW3T7kUHt3Y1s8/3mpkw+5oEePuXIszYv44OP6ZZYufRzg8NGjF/WwC8Bga5G2StNx09yBp2LrprvGeCdg3bzFjSBOml0oVRAoyBZv2HuBua8u8d6pnSoS7A4FjSBP0GutGxpAn2LXxzY0kj3WoN/H1PN3t2FIdp6IReca7p3Uw7kzYzO0Y0c5De+Yom5OqUyIAooKJXQgKdTehRpEcK1GaJplSd9RqxjACs+l2WgeffI+V9NAKGQuRwnVXi48S0lbS1bqCTvHi3s3AwFptLAlfSKhmXd+iWaSXzd52A7c8FAmH1kyjT6xPJQ8HafHeZza4HFhg5D/DqhtOnKTj7M8BMdUG4g4z4HMkAH5WpEN3+v2zGdHv9mSdy/aSYMSmWtB1LPSya2KqjvMlsMsb448FkfHwEZpMVpLppVhhWB+ZbGOrZn2Wyl37124ijqZuHJ7eaSG9hlN+e0RNcZeJo6kbhya0m0ptE+SIufkbeI5hdSkB105QI1hre+3D2eizJ4vnrtvZ4Hh9OYI5AcKiXxeQF7iAEzw+mpp1E2CFzkQCf7W6ZprY4NasiaHXjbm3z/ZbLCcrScIHlXev1y7253WLsYZSAtGslZJkzY3Zldylg893frawu9LRaRK2NUt51LY+8bEG0My9C+04YFFv/VTvqngo/hqvwdDjOs4qtgdoRsumQ/UnBF89tZjWVrur/2OoX87YHcBiVFeG8wG6eWRJSvg8aYEqmMiA44RYqENc1M8AUrz5oQAvnA11w1l3QBsoFLGFlrjBubK39CJ/5MkG5Ck9kgzp3Gq/ZRK2JUK1kQ5iWgEyYxadBKYrFREuzNy9E8Zz2Q+kSvOQUuPrFpQCy+tChC0YJrV0aBom/myGe7nz+8I9Kc4UdM4MZTsNQqJSuJ15ITvADLEd2LB2VNGwXz7LFJodlNRVZaG6V6atVoj7AbU37yu933WiV/jo3YI9y5XwdaluWkFl96iukGfFcmMERHWJqDYvWVsfiFL/s+4eHGqh9WstWTUl8nQmDfiHtiYRSi/5pg4HSy3oOnvkWzTdrZezVG7XJhLok9agSDW3UR5CgMDoj2fc0EaZ+Aa1MJ9PVkKY2culQJSXJal+oRPdS9So9OIoX9hSQFCfA/PivHrVOHD1q7iv9Thx7gdLUnenR68XSo+hNHBTpMWtD6BGK0HMMVtz6wTRJ4piELs0NMKKDgHpkk9fA0WPXQtCjwy7liWipIUmq2ZZ0AumRW4YJa6RQtOkU4iCzDhRlWtz+KXIeN8yQ9BFaTw9yVVnJFu6q81UzTHOSHcwamCFfV7by1NcQNEvrWn1UI9WJA93xKdtrHcdEx6dGrxcLsONTY9aGMNLxqVHrBzPW8SkSHQSE6/jU2LUQwDs+xbakE0iPXFG7aKOpSKoJANsLqzHqQAHohVVzrgtBi47naXFpJNcgskARUWFQptOygaLsKqGucDu/HZvMiEfSgZOBG6isw0C5ixrFVHYJqZPKhl3QQyyktz93EihWWNUo1BKbdJpnC25x9UUET3t/tPw0c6fN2TxiaUfWvKRx6HnseKvcVqiuOU1uIsvz+KymtJzdDtoxS500ZiuBwaOHXodOTg9arirY62g7s17YV4Wk1jgA1jWg1zLWNcodGMjlliWSbScEQGHXQTraE2oHxE7exgQnE6k2o3PpIzerRTEbqx9rUnTXQN5y2cJwVnVnErUqWO60cqaA1gh2/v/9EhD1MtUn5miXMXrhCKK5S1+26ulA3CfAvSJLFLvPKB6uC+ttckiTqewT0VqAs7nY4enfUh+Lv1tN/TYSavjRHKfws+xFRPqvSR8i0gZ4txPRTb693lZL19K9aqfVtfvgQG6Ig/gIztDBa+G7Uju8KTY1kcV85sYO+d1uz+KxH0xss6JZ2h/ZocqGIsZzN/+yOhRIO7SbilPeWAaHlS/KZoEErrx6W+Fj33M0Rg8qhas9/k4OxoezH93lgerwoZ1huVK2S5KIjvKE8y5PxgtqjZPVCfgWg+qCRZagGGpHegGZRES4etesVCdkraFtxUTdCqko00isFXZgvcDo0KmDvOdWc6uFVbJKs+Z3oLBuqz73FFYFZRqJ36I7ARyPsP37cmORdEmoixfRjHxVcbD8GXZTT/zMZPfB2VhE9kD+U08hSRG7/IL4/QHLmXGsmr5WQd4qOFhrMFpNV7qMMXKHAsBvJNSA0CJTnghR51JHAKEyfHmFMB/FqyrapBKky6eGoEUFeWQRDIbt2silAaFFZhbYftY/dN3IZJVejwZK8MnR5hjBm/msA+kRo4bOfDoYGQhuuZlUEwSCkB/294WifAoMIDp2jJ4hKJU4gLRocXhCCRkIICPJrwGoRTSPQ2w/xyhSJ9cC0SM0fO+lQB+rdrHlUI9vEz/SaBO6sSDpaTdb/XhaNLETrUK7I0+jx+lCAqCmWy3bKHqU8uDadhR6GlnZRtGi5Plh2j+htpFLlVyLhO+ya+nUWazS69LQayZrAHpEomTT9cCbuTQwtOkMX8ssxEbxGuYOMmxMM7D5RIjNCkObThojR6OJaUDojUGQ64VOf6i2zUOQFYAekUeALqsFoktIr2rXADSJPMck1SgtNQCQ8SpERnVB6cWKpYjUB7CX2ItwrNE/dQDpzSYnXhGKQJtaJ5Q2OccjWgP/JoY2HZ8k/UEFhciUCNpUKPD4EMAj7MYCojd4/5IENbVbljqaiCLMf1EktOa21qAAxrUaU7WKd70ODK81uVQgQJkGkVuAdGxEPS6QElQCgRVuzaLUCQVFrriSnpUN1knYQWjz214cEL6D6FAqJF6YilzmIUO8AxOMbhrGFBaG5goLih52NFqadRwoWvO52x8HTYZXCQRFbPAGaxliajdW9xPzEUwdLnCgaEXoEabsl0BQxKgvD8KrwAFrLoBaCn1bFZc8Fj3R8JHMzT5JNxioM6A14mwBATsDENRUr4AcIKe1StgBBElMe8qyH8+QMwVCtQPTvO9ngHgTHdJbgSBb4IB6KxC8SiBQbwWCmNqdqP3E9CdOesDACOqsY63jQHp5ELQKHFAvD4JXCQTm5aHADX3NBfl+PEhnFIQewLpl04uEYJWAZml7rA7CcB0TevwPQnOFtcXt4l7myh6u1d6XO2BbNBB5o9eYhRrVd6Rxg0iLTkwU6u4anwIFglASjAEIFShAhBSXKbtYKS5YdlLLt1/q81rhQJDie/cASFU4EKTYuXbqac37bx8WJ9bAAiDn0H88D6Ie1pEgiDkA+ViAQNBZIvrf5ACAUw0JjFgUev0n+iSplVgg5PDmAGkS9LBSsLQhgoqTTGvUFGeYukkpDVXWKCkNVLoJ8WBk+5PRCwCtBhYIOR7cFbm/Zklqe3iBnNdNt71LsB0EN0V/HtORktJOTCEF6vDgKjCnmwvIhUGr0AFvRIUkY3NxODWoRocIcFWSRGH0Pky9gASn+nJ88BM01xITjixkrQStgrXzjhD8mnAQFNPYduMZhB9QQwIgNnwZkDAr6YuABikBDNRdsIG6uwTwxQsQADrYUVkzaPMpUWAIQbQKFQwIpV/VZpbXSf2qNrPcQ0thFWqdksISVDed/AQPAKUVEAQttTMea6TUznl0UlpADMcXYMPx5aPbH5ZcmE+JAkGIjraAurcGFAA1zwfoTAoQADoFItiswDoeBEmFPTFrxBS2w/SQOYZgcwxFB/th/GrPsvkcxzbyvBBgtqIHFIBuQAdYSeg8YpVl6TbNFhgEPXZnw6PCefo1aisgAFohAagBBQgAnQgDdD8FCAQdhaN9a2wUTvf1kHGScf+14xKEShwgUgCtVgUDROlHGEo/QlEqI/Hos6ohARIDmk9Yg4OkyEP1wFEs4SAoht7r+PAAoh7UkCCIxeQJpZjfG5QAdIvreBAkyzBM+vRqSADEYkJ7End8ArAY2ICCoAYxD6G0FaqTTrJEABsqShQYQpPjExBKBQ4MqUMQSodwhI4hPIoVDgQpiJUMuLULfj4bOUuA3rEBBUWNL0gnGUkhppK7EKGIhuEjgTJihQVELiVsqAdDboUFQG4VTlKbWwMKghrxYXhVOACkNl36JcxK6gKwjbRgljwBFzkZlO3EAC1tHQmOGEBdrCOBEUsApuvrSJJbqEECqVMvGWKTse7WG0rDgt1hU5xPzHcEoIwdYgrQzMMaM1wrkn244MSLPQOP+JVyIvGGixQVNOgVYEqV5DUIg1ed1YleJerQ72QLL+MKv303V57hpiTgt4aGiZ7PV7NpNyw87SimfX1KnoBpN2HhabOaQltQNvWh5Vt0UF+HhqOf78AEobuCgqSnty7YoAe5VbhxWFf1iHUHyzVEA2SDFL+kCXT7MAxvTg0DFW+zCHPqADd/w/BwalDwWGO2sca4QoIjp7trt8YOdnducVhXe+GnRhB47ac6elqUJBCODTRAkuQ3oFpTIQGSS+PMgeloV1Bw9OAGEAZGCk/Iy4DYraCMjqrf+h6hvsetzTuIBJ1hkqI4/BU7qVW+0LZV+2Rq1B38rIQpft+AkuAgCePuSxRLpNo7G9Bi53gyGcSq3tiAVN5f2wBjr3yyzmkBZDEMiENosTsPT4PJweSkuAzBqicU0t32UbqUFtNKK5BXXRWpnlcdtaMnr4aQau8I5dUQVvXGBqTqdtW+UUMJ2H5RtAwsVcuAqE3zfJQV00q7Jgm/8JbQvaEv/GmFY9Pm06Y4R6OT0cHmi5p/tho4LRlFa8t+6jV7B7WuZAIqCyLV+4nSNbLO8RNxsHVHKHQYXKJZYl18uT2cXH2djK1pGalBHb/IFH5FoDxKx2XoC2hEQGpJipxHy/MUMddvKNaxfIJjnrUOC5hfRCKJzYDya13VQc+u7qZ31llINVcvceJX6+pQLcD5mSYoW7q8CkLlEPbd+MlyfcT+AcaykgkdDywCxMKuqMP6xHU9zDNr4ZEZFeACwukrrNfCrLCYbpogbVPpKliUXzJxksiHKsD8VoU4i1LoVqYT2EKxDwIe0sEjRqpWELsOWo+oQ3+l3T3fweFHYYCD/C7a4mRHkkVRGKdFU7dFUbT3wwlOtyJRLXc2jYMhIav7XaHKEGiBJK3LjCGqTnEoBbi2t1A1nYoeVOq3MY8aqJsNnvxDKPWj8BnHcDbtqV5sy2/ZCeiJiBF9Rv8Sz2Y9k/5QpAVY87C1RiB9sARj/PFgMj4+MoH+7M8yLSepD/i3Z/QEaQ9nSSILz+PDSf73ZTF5McE7IS71Y7xHSGwvW5DAitA+7ZaKDWigNu/Cr6w0hpfEv7N+xm40BjYJiFa7vUlaPKddWto1WaLb4IANazbia3YXhc9PR/Kes0RE2/svW/XkNUkxmKedeBhH7KyQwQ6iqLBFNCeobpi+7KHXHtY+cuLwHM9ZOad17KGaB6ymok4PJgdfxgeTo+nV4UQG4e7S/nx9entufzu9uuAziXzZg/7yP/8rC9P/8/n2/OjgYHyaf1NCvr34pQOYMpbH/DPF++vp7UWBfH7x5fT75b19+8X+fPrt3J5Qqhpwd99vbq5v7+/scYkIAaZM7st/Xttfbi/+o2G8w48U5kAOSSSPxx8PPhvI40MlzLPrq5vrbxff7u2z0/vTy+uv9s3txR39LoPDZ83sb79Mz+xfprf3308v9VLbf744Pb+4tb9ML7uM6PgJSeyAVmb7icRpxi5RlFf+6vPF+f3lHbXAty/Trx2yvPT/1AaB5aLEnyQNfHVxdX37N/vm+vrSvpx+/bOUYXkGnV/Ucunm+q/UMFen306/Xtw2+Db6aRVD3Nyd2me3f7u5vx60SePmCTWb3J5OmTE+21e0SZne3F7fX59R8xT1uCFRtvZx6O/39M/NaalGXpq6Mrfm5SBlbVo5dHZ92zQau59DD/Lu8uLi5n561VJi1QXLwU+plc6n16cXtMW8+I/vU1rhaYm6+8v029cOoGJO4Uu+Kia3MsJcPL6h1iKIzYPHKX7Z9w8PV2/E2MMowezN8tkIQbGoFkEYDyah/I3vvIpDj46+7cqJtilHu+ADxqFT+dRehklqLZHX0J8+Rp5N3RSCk8lWGLSk00dqYjumIgqTs8/22dXhIbOuHnhr6MB28y9wkM95sZHDShf+XTxfmad9HRW1hH2ZupTD6ukoc0aVN85rYMifD702cqKs3QoU1t8Wg3mLwTx6Ot5Poq2J90KU2mhGGiTY1KAiA48Ej6ypGxKfv1P8c+fEJEob4v9QbaioSg97k83DjYgzV2TGRi1sJm+YW/nWaJ4FDl8KpCOfNJ8oqFFM46yruzDAw0UpAucgkUsBCqgPwSrzW1kg9Elqz2PaMdpRyJd43ohIwHbYOjh6y+JAOcRpSt6gINCKiGOU4isU8W7gbfR32JVegcsbqHrDPf64JfkvLz0M/vf/Hv+4HQ7PKA5IsEhGyPPeKBsqCnzL+VuTiLCLgpQ4zZ4Uecm2iaAY2zxaZPJWVNgbPvmN72JpjkPIb+IUmBuInyOqj9/vU3S+NPpy832yf9AQfaIkt0/xrndGU8c5OyfIo/1kQ3TXpDuw6LMzCnaJn3CzLop7kHqS71LWKC9eWzbfhuJ8IHiXzfALW99nqx0XHgs2wAvf/li9VVCmdBmG0feAjRlpdXwTBl8Kt3EaUApvReIsdPFV+Ga5cP8a4c90HOeeegQlpwHyXhOSvAmVO37/55mXJdRtfKvsmAb5sRP60p2zxG72ZqXzF9o+hnHRPbQYyHVSGo0WbacXf6U95mmML+L4bThcomBxFgZsygIFTtOZ7ZrN3Eyg25Nef2M0Zf9OnfmaE/2Hm9vr/2ufT2//oDvw1eJ1/UQ9GOJqOPg6vfhFNcCavEXJoAxu7++nULLljK89sspn5EY080bFFEpbdLF3OIyaziGfhvMXkzE6mBzM2bop8TvXTbvl+ugR80LKNFo4/U6rTxKnJzYKh74kSVrBl+T2fcfvsv/GdPtJhJ3kj2wGY8Q/KmB0bZO0VlYQsw81xyghHpolPG8ScjjJzeSmo3wtyOUzwNyNHi2CbFTz6NnFfm071gBbb+cvjZihR2G6xLFH1dotk3es+G9MM/epA0rtuO/hYJEu/9jVhm8j29hpPZmMq7//31kHl3UiHcD0gs1dXJfTedL26razGtfmGLoqEk/Ho6PRuKv/6ElQlCHkunxBEXnfExy/vYprHUR3x6jWPfzV+2F//zlG0R/teYyxTdN+qD/0eRT8tcdO9+MYl8/lizKHWTj7q+l6NYgg3GdTSvvx8wvFWrD7oLv2KapnA19E3Nl82E4HXHhmQt0ve7ese54799BCoba9s3JsqhCq9aoSuVG8XebHf+eGXJMA67sLeBUA3QlKEuzPwEi/0C8V5P4zSZf7tFS974ZIFs4hsZN5KHZxhAMXB86r+rjz/WgV0FLsrq1Vyw3gdRooAFVWjZ1kFv1chgqonnz4+d9ffI8lyQ8jsHWBUb5OQNFCFqyYPvp+/2X/48Pev6+AysmDajta5oz80M1ojUtwmkUjF89R5qV3OE35ulcZYMCejKhzygVQjAjH6eudQ//9Iw8DkU9IWObpZc5N/ooUsXbpaMd1LSbl+pqT9uujxOOL1SkejAbbimQxcmKn3OToxPmKZhHMsMpy+qhcjHd7q2rZQonFuDFYdviODToSGZVjsnwvGcFJn3ICRWfvh7276dXN5fRsev83++7++/n02r65vb65uL2fXtztfdr758PeKvMf9j490CcPD3sJesLuXRo6j79QDizKbMIef2J/2Avsf7TWRoS+5T5ehk6+klr88Kn80BMHpPz5h/IDO/l5Ha2n75lwK379Pf9DYfbO85q2owr8TvMp58ImNhOaLX+n+VIVXorHMv2HKov5+RCmajkBvqpE1lrNoMnCmCwILVtVOv60KLH0wfgHfqVvSr0l+m3/5ODop8mP4x9Pfv9BjgaL41Ju1hypiB7/dPTx8Mfx5EhP9FJF6/H45ONPJ8cnhz+qyObBfor2nh8sU9L/cHJClf/p+FiWwu39hX1WnjdKlAzw409Hxz+NT45+UlC/OupEHfsUeeFCMQuODw8PPp6cTKT1pxzwE5O/RIHr5WH/pOUff/x4+JFyUCl8TelKZf/jTx+PfjyafFQRn0eeUC94+0e0vo/HH48/6ghnO74crFb89icnJ9T2Y5XiV8acKOyvSODHY8rg6OREyf5tBkqZMB4f/XRw+PHo8FCHAisEmplx8tPkiHYCJ2NtHjw4Qo2NUs04oS3Tj0dHx1o500lHrZk6OqL91MnhsUJZJa1DWHbxkxKT8QltLSeTHw8UDLNGJI1RkPAr6bQoUdfh8GB8fHygkFfN49k6jek+LTNHP/5EexKFroTwcA4A+bN/+JHmzeTgpyNVEquQ+PpkxoeTjz+NaUWSNkl7f4V8qTieUN/ip6OxdMPGtC0GOnwoJC2aNqhH1Jk9OPr9H3u//z8lMNIE</metadata>
+  </SimplicityStudioMetadata>
+</iarProjectConnection>

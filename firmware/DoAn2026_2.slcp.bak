@@ -1,0 +1,51 @@
+# Silicon Labs Project Configuration Tools: slcp, v0, Component selection file.
+project_name: DoAn2026_2
+label: DoAn2026_2
+source:
+- {path: main.c}
+- {path: app.c}
+- {path: sensors.c}
+- {path: rc522.c}
+- {path: ../common/protocol.c}
+- {path: ../common/sensor_math.c}
+include:
+- path: .
+  file_list:
+  - {path: app.h}
+  - {path: sensors.h}
+  - {path: rc522.h}
+  - {path: board_config.h}
+- path: ../common
+  file_list:
+  - {path: protocol.h}
+  - {path: sensor_math.h}
+sdk: {id: simplicity_sdk, version: 2024.6.2}
+toolchain_settings: []
+component:
+- {id: EFR32MG21A020F1024IM32}
+- {id: bluetooth_feature_legacy_advertiser}
+- {id: bluetooth_feature_system}
+- {id: bluetooth_stack}
+- {id: brd4001a}
+- {id: brd4180b}
+- {id: clock_manager}
+- {id: device_init}
+- {id: dmd_memlcd}
+- {id: emlib_usart}
+- {id: glib}
+- instance: [inst]
+  id: i2cspm
+- instance: [vcom]
+  id: iostream_usart
+- {id: memlcd_usart}
+- {id: sl_system}
+- {id: sleeptimer}
+- {id: udelay}
+configuration:
+- {name: SL_IOSTREAM_USART_VCOM_BAUDRATE, value: '115200'}
+- {name: SL_IOSTREAM_USART_VCOM_FLOW_CONTROL_TYPE, value: usartHwFlowControlNone}
+- {name: SL_IOSTREAM_USART_VCOM_RX_BUFFER_SIZE, value: '256'}
+- {name: SL_BOARD_ENABLE_VCOM, value: '1'}
+- {name: SL_STACK_SIZE, value: '4096'}
+ui_hints: {}
+

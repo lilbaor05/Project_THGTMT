@@ -13,6 +13,23 @@
 /* Variant 1=SHT21, 2=HTU21D (user module HTU21 04027 -> 2). */
 #define DA_SHT_VARIANT 2
 
+/* RC522 (USART2 SPI Mode 0, shared with MemLCD bus on EXP header, own CS/RST):
+ *   - MOSI = PC00 (EXP4)
+ *   - MISO = PC01 (EXP6)
+ *   - SCK  = PC02 (EXP8)
+ *   - CS   = PD02 (EXP11, active LOW; MemLCD uses PC03/EXP10 active HIGH)
+ *   - RST  = PD03 (EXP13) */
+#define DA_RC522_MOSI_PORT gpioPortC
+#define DA_RC522_MOSI_PIN  0u
+#define DA_RC522_MISO_PORT gpioPortC
+#define DA_RC522_MISO_PIN  1u
+#define DA_RC522_SCK_PORT  gpioPortC
+#define DA_RC522_SCK_PIN   2u
+#define DA_RC522_CS_PORT   gpioPortD
+#define DA_RC522_CS_PIN    2u
+#define DA_RC522_RST_PORT  gpioPortD
+#define DA_RC522_RST_PIN   3u
+
 #if DA_WIRING_VERIFIED
 #if DA_SHT_VARIANT != 1 && DA_SHT_VARIANT != 2
 #error Select DA_SHT_VARIANT (1=SHT21, 2=HTU21D)
