@@ -97,11 +97,18 @@ class BleakBackend(BaseBleBackend):
                 "connectable": True,
             })
 
-        scanner = BleakScanner(detection_callback=detection_callback)
+        try:
+            scanner = BleakScanner(detection_callback=detection_callback, scanning_mode="active")
+        except TypeError:
+            scanner = BleakScanner(detection_callback=detection_callback)
         try:
             await scanner.start()
         except Exception as exc:
-            on_error(f"Cannot start Bleak scanner: {exc}")
+            msg = str(exc)
+            if "POWERED_OFF" in msg or "not powered on" in msg.lower():
+                on_error("Bluetooth is turned OFF on this PC. Turn on Bluetooth in Windows Settings, then click 'Start Scan'.")
+            else:
+                on_error(f"Cannot start Bleak scanner: {msg}")
             return
         try:
             await stop_evt.wait()

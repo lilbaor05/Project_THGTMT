@@ -6,6 +6,8 @@ import struct
 from typing import Any
 
 DOAN2026_SERVICE_UUID = "9716d472-766d-4dae-95e1-b6ac1d272026"
+DOAN2026_COMPANY_ID = 0x02FF
+DOAN2026_NAME_TOKENS = ("DA2026", "AIM_RADIANT")
 
 SENSOR_STATUS_NAMES = {
     1: "OK",
@@ -87,6 +89,66 @@ def describe_uuid(uuid_str: str) -> str:
     return ""
 
 
+def is_doan2026_name(name: str | None) -> bool:
+    upper = (name or "").upper()
+    return any(tok in upper for tok in DOAN2026_NAME_TOKENS)
+
+
+def _bcd_byte(b: int) -> int | None:
+    hi, lo = (b >> 4) & 0x0F, b & 0x0F
+    if hi > 9 or lo > 9:
+        return None
+    return hi * 10 + lo
+
+
+def decode_doan2026_mfg_payload(payload: bytes) -> dict[str, Any] | None:
+    """Decode current firmware/app.c Scan Response Manufacturer Data (Company ID 0x02FF).
+
+    Layout (8 bytes for 4B UID, or 11 bytes for 7B UID):
+      [0..1] Temp BCD (int, frac) -> e.g. 0x32 0x31 = 32.31 C
+      [2..3] RH   BCD (int, frac) -> e.g. 0x31 0x06 = 31.06 %
+      [4..]  Latched RFID UID (4 or 7 raw bytes; all zeros if no card scanned yet)
+    """
+    if not isinstance(payload, (bytes, bytearray)) or len(payload) not in (8, 11):
+        return None
+    t_int = _bcd_byte(payload[0])
+    t_frac = _bcd_byte(payload[1])
+    rh_int = _bcd_byte(payload[2])
+    rh_frac = _bcd_byte(payload[3])
+    if None in (t_int, t_frac, rh_int, rh_frac):
+        return None
+
+    temp_c = round(t_int + t_frac / 100.0, 2)
+    rh_pct = round(rh_int + rh_frac / 100.0, 2)
+    sht_ok = not (t_int == 0 and t_frac == 0 and rh_int == 0 and rh_frac == 0)
+
+    uid_bytes = bytes(payload[4:])
+    has_uid = any(b != 0 for b in uid_bytes)
+    uid_text = ":".join(f"{b:02X}" for b in uid_bytes) if has_uid else "--"
+
+    return {
+        "format": "mfg_02ff_bcd",
+        "version": 2,
+        "filter": False,
+        "sht_status": 1 if sht_ok else 5,
+        "sht_status_text": "OK" if sht_ok else "Pending / Zero",
+        "sht_temp_c": temp_c if sht_ok else None,
+        "sht_rh_pct": rh_pct if sht_ok else None,
+        "rfid_status": 1 if has_uid else 7,
+        "rfid_status_text": "OK (Latched)" if has_uid else "No card",
+        "rfid_uid_len": len(uid_bytes) if has_uid else 0,
+        "rfid_uid_prefix": uid_text,
+        "raw_hex": bytes_to_hex(bytes(payload)),
+    }
+
+
+def extract_doan2026_from_mfg(mfg: dict[int, bytes]) -> dict[str, Any] | None:
+    raw = mfg.get(DOAN2026_COMPANY_ID)
+    if raw is None:
+        return None
+    return decode_doan2026_mfg_payload(bytes(raw))
+
+
 def decode_doan2026_payload(payload: bytes) -> dict[str, Any] | None:
     """Decode the 10-byte DoAn2026 BLE Service Data payload (firmware/app.c:53-70).
 
@@ -114,6 +176,7 @@ def decode_doan2026_payload(payload: bytes) -> dict[str, Any] | None:
         uid_prefix += ":..."
 
     return {
+        "format": "svc_10b",
         "version": version,
         "filter": bool(filt),
         "sht_status": sht_status,

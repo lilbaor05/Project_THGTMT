@@ -26,7 +26,13 @@ if str(APP_DIR) not in sys.path:
     sys.path.insert(0, str(APP_DIR))
 
 from backends import BaseBleBackend, create_backend
-from decoder import describe_uuid, format_manufacturer_data, format_service_data
+from decoder import (
+    describe_uuid,
+    extract_doan2026_from_mfg,
+    format_manufacturer_data,
+    format_service_data,
+    is_doan2026_name,
+)
 
 
 class DeviceStore:
@@ -82,6 +88,8 @@ class DeviceStore:
 
         mfg_fmt = format_manufacturer_data(mfg_raw)
         svc_fmt, doan = format_service_data(svc_raw)
+        if doan is None:
+            doan = extract_doan2026_from_mfg(mfg_raw)
         uuids_fmt = [{"uuid": u, "label": describe_uuid(u)} for u in uuids_raw]
 
         with self._lock:
@@ -199,7 +207,7 @@ def run_cli(store: DeviceStore, duration: float, filter_text: str, da2026_only: 
             if da2026_only:
                 devices = [
                     d for d in devices
-                    if d.get("doan2026") or (d["name"] or "").upper() == "DA2026"
+                    if d.get("doan2026") or is_doan2026_name(d["name"])
                 ]
             if sys.stdout.isatty():
                 os.system("cls" if platform.system() == "Windows" else "clear")

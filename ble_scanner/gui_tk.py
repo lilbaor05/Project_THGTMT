@@ -3,11 +3,15 @@
 from __future__ import annotations
 
 import json
+import os
+import platform
 import threading
 import time
 import tkinter as tk
 from tkinter import filedialog, ttk
 from typing import Any
+
+from decoder import is_doan2026_name
 
 
 def _age_text(epoch: float | None) -> str:
@@ -56,13 +60,16 @@ def format_device_report(
         lines.append("=== DoAn2026 DECODED SENSOR DATA ===")
         t_str = f"{s['sht_temp_c']:.2f} C" if s["sht_temp_c"] is not None else "--"
         rh_str = f"{s['sht_rh_pct']:.2f} %" if s["sht_rh_pct"] is not None else "--"
-        lines.append(f"  Version / Filter : v{s['version']} / {'ON' if s['filter'] else 'OFF'}")
+        if s.get("format") == "mfg_02ff_bcd":
+            lines.append("  Packet Format    : Silicon Labs 0x02FF Manufacturer Data (BCD + RFID UID)")
+        else:
+            lines.append(f"  Version / Filter : v{s['version']} / {'ON' if s['filter'] else 'OFF'}")
         lines.append(f"  HTU21D Temp / RH : {t_str}   |   {rh_str}")
         lines.append(f"  HTU21D Status    : {s['sht_status_text']} ({s['sht_status']})")
         lines.append(
             f"  RC522 RFID       : UID {s['rfid_uid_prefix']} (len {s['rfid_uid_len']}) | {s['rfid_status_text']} ({s['rfid_status']})"
         )
-        lines.append(f"  Raw 10B Payload  : {s['raw_hex']}")
+        lines.append(f"  Raw Payload      : {s['raw_hex']}")
 
     lines.append("")
     mfg = d.get("manufacturer_data") or []
@@ -165,10 +172,16 @@ class BleScannerTkApp:
         ttk.Label(top, textvariable=self.var_status).pack(side=tk.RIGHT)
 
         self.var_error = tk.StringVar(value="")
-        self.lbl_error = ttk.Label(container, textvariable=self.var_error, foreground="#b91c1c")
+        self.err_frame = ttk.Frame(container)
+        self.lbl_error = ttk.Label(self.err_frame, textvariable=self.var_error, foreground="#b91c1c")
+        self.lbl_error.pack(side=tk.LEFT, fill=tk.X, expand=True)
+        self.btn_bt_settings = ttk.Button(
+            self.err_frame, text="Open Bluetooth Settings", command=self._open_bt_settings
+        )
 
         # 2. Filter bar
-        flt = ttk.Frame(container)
+        self.flt_bar = ttk.Frame(container)
+        flt = self.flt_bar
         flt.pack(fill=tk.X, pady=(0, 8))
 
         ttk.Label(flt, text="Filter:").pack(side=tk.LEFT, padx=(0, 4))
@@ -269,6 +282,13 @@ class BleScannerTkApp:
         self.var_rssi_txt.set(f"{v} dBm")
         self._refresh_ui()
 
+    def _open_bt_settings(self) -> None:
+        if platform.system() == "Windows":
+            try:
+                os.startfile("ms-settings:bluetooth")
+            except Exception:
+                pass
+
     def _on_clear(self) -> None:
         self.selected_addr = None
         self.gatt_cache.clear()
@@ -337,7 +357,7 @@ class BleScannerTkApp:
         for d in devices:
             if named_only and not d.get("name"):
                 continue
-            if doan_only and not d.get("doan2026") and "DA2026" not in (d.get("name") or "").upper():
+            if doan_only and not d.get("doan2026") and not is_doan2026_name(d.get("name")):
                 continue
             if d.get("rssi") is not None and d["rssi"] < min_rssi:
                 continue
@@ -378,11 +398,18 @@ class BleScannerTkApp:
         state_txt = "SCANNING" if scanning else "STOPPED"
         self.var_status.set(f"{state_txt}  |  {len(shown)} / {len(all_devs)} devices  |  {snap['backend']}")
 
-        if snap.get("error"):
-            self.var_error.set(f"Error: {snap['error']}")
-            self.lbl_error.pack(fill=tk.X, pady=(0, 6))
-        else:
-            self.lbl_error.pack_forget()
+        err = snap.get("error")
+        if err:
+            self.var_error.set(f"Error: {err}")
+            if not self.err_frame.winfo_ismapped():
+                self.err_frame.pack(fill=tk.X, pady=(0, 6), before=self.flt_bar)
+            if platform.system() == "Windows" and "bluetooth" in err.lower():
+                if not self.btn_bt_settings.winfo_ismapped():
+                    self.btn_bt_settings.pack(side=tk.RIGHT, padx=(8, 0))
+            elif self.btn_bt_settings.winfo_ismapped():
+                self.btn_bt_settings.pack_forget()
+        elif self.err_frame.winfo_ismapped():
+            self.err_frame.pack_forget()
 
         existing = set(self.tree.get_children())
         wanted_ids: list[str] = []

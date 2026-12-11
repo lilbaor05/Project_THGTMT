@@ -7,6 +7,8 @@ import threading
 import time
 from typing import Any
 
+from decoder import is_doan2026_name
+
 import gi
 
 gi.require_version("Gdk", "3.0")
@@ -60,13 +62,16 @@ def format_device_report(
         lines.append("=== DoAn2026 DECODED SENSOR DATA ===")
         t_str = f"{s['sht_temp_c']:.2f} C" if s["sht_temp_c"] is not None else "--"
         rh_str = f"{s['sht_rh_pct']:.2f} %" if s["sht_rh_pct"] is not None else "--"
-        lines.append(f"  Version / Filter : v{s['version']} / {'ON' if s['filter'] else 'OFF'}")
+        if s.get("format") == "mfg_02ff_bcd":
+            lines.append("  Packet Format    : Silicon Labs 0x02FF Manufacturer Data (BCD + RFID UID)")
+        else:
+            lines.append(f"  Version / Filter : v{s['version']} / {'ON' if s['filter'] else 'OFF'}")
         lines.append(f"  HTU21D Temp / RH : {t_str}   |   {rh_str}")
         lines.append(f"  HTU21D Status    : {s['sht_status_text']} ({s['sht_status']})")
         lines.append(
             f"  RC522 RFID       : UID {s['rfid_uid_prefix']} (len {s['rfid_uid_len']}) | {s['rfid_status_text']} ({s['rfid_status']})"
         )
-        lines.append(f"  Raw 10B Payload  : {s['raw_hex']}")
+        lines.append(f"  Raw Payload      : {s['raw_hex']}")
 
     lines.append("")
     mfg = d.get("manufacturer_data") or []
@@ -394,7 +399,7 @@ class BleScannerGtkWindow(Gtk.Window):
         for d in devices:
             if named_only and not d.get("name"):
                 continue
-            if doan_only and not d.get("doan2026") and "DA2026" not in (d.get("name") or "").upper():
+            if doan_only and not d.get("doan2026") and not is_doan2026_name(d.get("name")):
                 continue
             if d.get("rssi") is not None and d["rssi"] < min_rssi:
                 continue
